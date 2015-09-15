@@ -1,9 +1,17 @@
 This page shows the current supported termination conditions by the VGDL engine. The VGDL engine terminates the running game when any of the conditions is satisfied. The game is terminated with either a Win or Lose state.
 
 ## List of Termination Conditions:
-**SpriteCounter:**  
-**MultiSpriteCounter:**  
-**TimeOut:**  
+### Common Properties:
+**win:** It indicate the level state when the termination condition is satisfied. It take either `True` for winning or `False` for losing (Default value is `False`).
+### SpriteCounter:
+**Description:**  
+Level is terminated if the number of a certain sprite is less than or equal to a certain value.  
+**Properties:**  
+
+### MultiSpriteCounter: 
+Level is terminated if the summation of two different sprites is equal to a certain value.  
+###TimeOut:
+Level is terminated if the game time is larger than or equal to a certain value.  
 
 ## Examples:
     SpriteCounter stype=avatar limit=0 win=False
