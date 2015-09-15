@@ -1,1 +1,1 @@
-Test
+Sprites are the main game elements. They are defined in the `SpriteSet` section of the game description file.
