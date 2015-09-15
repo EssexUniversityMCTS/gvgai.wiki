@@ -1,4 +1,4 @@
-All sprites in VGDL have some common properties. These properties can be altered to change the behavior or the look of the sprite. In the rest of the document we divide the properties according to its usage (Note: not all properties work with all Sprite Types, for example: `speed=1` doesn't affect sprites of type `Immovable`).
+All sprites in VGDL have some common properties. These properties can be altered to change the behavior or the look of the sprite. In the rest of the document we divide the properties according to its usage (**Note:** not all properties work with all Sprite Types, for example: `speed=1` doesn't affect sprites of type `Immovable`).
 
 ## List of Common Sprite Properties:
 ### Graphics:
