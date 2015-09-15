@@ -1,8 +1,9 @@
 The Video Game Definition Language (VGDL) is a language design by Tom Schaul, originally implemented by him in Python using py-game. This project is a Java port of the original py-vgdl (we call it, not surprisingly, java-vgdl). The Java port is not fully function yet compared to the original engine (only support GridPhysics).  
   
 To define a game in VGDL, you need to define two or more files:
-- Game Description File: Specifies all game objects, their interactions, and the termination condtions.
-- Level Description Files: Each file is a 2D matrix of symbols which specifies a single level for the described game.
+- **[Game Description File:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File)** Specifies all game objects, their interactions, and the termination condtions.
+- **[Level Description Files:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Description-File)** Each file is a 2D matrix of symbols which specifies a single level for the described game.  
+
 Here is an example for Game Description File for Sokoban game, followed by the first Level Description File.
 
     BasicGame
