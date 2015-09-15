@@ -1,4 +1,9 @@
-The Video Game Definition Language (VGDL) is a language design by Tom Schaul, originally implemented by him in Python using py-game. This project is a Java port of the original py-vgdl (we call it, not surprisingly, java-vgdl). The Java port is not fully featured yet (only support GridPhysics).  
+The Video Game Definition Language (VGDL) is a language design by Tom Schaul, originally implemented by him in Python using py-game. This project is a Java port of the original py-vgdl (we call it, not surprisingly, java-vgdl). The Java port is not fully function yet compared to the original engine (only support GridPhysics).  
+  
+To define a game in VGDL, you need to define two or more files:
+- Game Description File: Specifies all game objects, their interactions, and the termination condtions.
+- Level Description Files: Each file is a 2D matrix of symbols which specifies a single level for the described game.
+Here is an example for Game Description File for Sokoban game, followed by the first Level Description File.
 
     BasicGame
     SpriteSet
@@ -21,6 +26,5 @@ VGDL describes games in a very concise manner, each game taking a few dozens of 
 
 - **[SpriteSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)** Defines all available sprites for the game, including their parameters and display settings.
 - **[TerminationSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Termination-Conditions)** Specifies the end conditions of the game, indicating whether the player wins or not.
-Sokoban definition.
 - **[InteractionSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions)** Specifies what events occur when two sprites of a given type collide in the game.
 - **[LevelMapping:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping)** Defines relationships between characters, used in the level definitions, and the available sprites. 
