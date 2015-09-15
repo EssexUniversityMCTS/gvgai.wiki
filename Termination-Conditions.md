@@ -1,6 +1,7 @@
 This page shows the current supported termination conditions by the VGDL engine. The VGDL engine terminates the running game when any of the conditions is satisfied. The game is terminated with either a Win or Lose state.  
 
 Termination conditions are written in TerminationSet in the game description file. The list of conditions must be in the following format:  
+
     Condition parameters win=True
     or
     Condition parameters win=False
