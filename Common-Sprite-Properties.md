@@ -1,5 +1,6 @@
 All sprites in VGDL have some common properties. These properties can be altered to change the behavior or the look of the sprite. In the rest of the document we divide the properties according to its usage (Note not all properties work with all Sprite Types, for example: `speed=1` doesn't affect sprites of type `Immovable`).
 
+## List of Common Sprite Properties:
 ### Graphics:
 **shrinkfactor:** Scale the sprite size. It can take any `float` value, for example: `shrinkfactor=0.5` decrease the sprite size into half, while `shrinkfactor=2` increase the sprite size into double (Default value is `1`).  
 **invisble:** Render the sprite as invisible. It can take either `True` or `False` (Default value is `True`).  
@@ -17,7 +18,7 @@ All sprites in VGDL have some common properties. These properties can be altered
 **orientation:** The direction the object is pointing towards. It can take any `direction` value (Default value is `NONE`).  
 **rotateInPlace:** If the sprite can rotate without changing its position. It can take either `True` or `False` (Default value is `True`).  
 
-### Examples:
+## Examples:
     bullet      > Missile speed=0.5 orientation=DOWN img=bullet
 Define `bullet` sprite of type `Missile` which moves down with 0.5 block every time tick and is rendered as `sprites\bullet.png` file.
   
