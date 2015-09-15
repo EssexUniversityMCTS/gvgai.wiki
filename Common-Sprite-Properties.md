@@ -23,5 +23,6 @@ Define `bullet` sprite of type `Missile` which moves down with 0.5 block every t
   
     cannon      > Passive invisible=True
 Define `cannon` sprite of type `Passive` which is not rendered on screen.  
+
     randomEnemy > RandomNPC cooldown=5 img=bee
 Define `randomEnemy` sprite of type `RandomNPC` which updates itself every 5 time ticks and is rendered as `sprites\bee.png` file.  
