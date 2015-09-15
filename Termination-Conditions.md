@@ -9,24 +9,24 @@ This page shows the current supported termination conditions by the VGDL engine.
 Level is terminated if the number of a certain sprite is less than or equal to a certain value.  
 
 **Properties:**  
-- **stype:**
-- **limit:**
+- **stype:** The sprite name for the condition. It takes `string` values that correspond to a defined sprite (No default value).
+- **limit:** The compared number. It takes `integer` values (Default value is `0`).
 
 ### MultiSpriteCounter:
 **Description:**  
 Level is terminated if the summation of two different sprites is equal to a certain value.  
 
 **Properties:**  
-- stype1:
-- stype2:
-- limit:
+- **stype1:** The first sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **stype2:** The second sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **limit:** The compared number. It takes `integer` values (Default value is `0`).
 
 ###TimeOut:
 **Description**  
 Level is terminated if the game time is larger than or equal to a certain value.  
 
 **Properties:**
-- limit:
+- **limit:** the amount of time which the level terminates afterwards. It takes `integer` values (Default value is `0`).
 
 ## Examples:
     SpriteCounter stype=avatar limit=0 win=False
