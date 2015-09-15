@@ -11,17 +11,27 @@ Here is an example for Game Description File for Sokoban game, followed by the f
         hole   > Immovable color=DARKBLUE img=hole
         avatar > MovingAvatar
         box    > Passive img=box
-    LevelMapping
-        0 > hole
-        1 > box
+    TerminationSet
+        SpriteCounter stype=box    limit=0 win=True
     InteractionSet
         avatar wall > stepBack
         box avatar  > bounceForward
         box wall    > undoAll
         box box     > undoAll
         box hole    > killSprite scoreChange=1
-    TerminationSet
-        SpriteCounter stype=box    limit=0 win=True  
+    LevelMapping
+        0 > hole
+        1 > box  
+
+    wwwwwwwwwwwww
+    w        w  w
+    w   1       w
+    w   A 1 w 0ww
+    www w1  wwwww
+    w       w 0 w
+    w 1        ww
+    w          ww
+    wwwwwwwwwwwww
 
 VGDL describes games in a very concise manner, each game taking a few dozens of lines of plain text. The definition is divided into four sections. On the right, you can see the definition of the game Sokoban.
 
