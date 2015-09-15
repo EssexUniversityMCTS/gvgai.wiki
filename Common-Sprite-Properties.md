@@ -19,8 +19,8 @@ All sprites in VGDL have some common properties. These properties can be altered
 
 ### Examples:
     bullet      > Missile speed=0.5 orientation=DOWN img=bullet
-Define `bullet` sprite of type `Missile` which moves down with 0.5 block every time tick and is rendered as `sprites\bullet.png` file. 
+Define `bullet` sprite of type `Missile` which moves down with 0.5 block every time tick and is rendered as `sprites\bullet.png` file.  
     cannon      > Passive invisible=True
-Define `cannon` sprite of type `Passive` which is not rendered on screen.
+Define `cannon` sprite of type `Passive` which is not rendered on screen.  
     randomEnemy > RandomNPC cooldown=5 img=bee
-Define `randomEnemy` sprite of type `RandomNPC` which updates itself every 5 time ticks and is rendered as `sprites\bee.png` file.
+Define `randomEnemy` sprite of type `RandomNPC` which updates itself every 5 time ticks and is rendered as `sprites\bee.png` file.  
