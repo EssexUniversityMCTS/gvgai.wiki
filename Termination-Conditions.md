@@ -2,7 +2,7 @@ This page shows the current supported termination conditions by the VGDL engine.
 
 ## List of Termination Conditions:
 ### Common Properties:
-- **win:** It indicate the level state when the termination condition is satisfied. It take either `True` for winning or `False` for losing (Default value is `False`).
+- **win:** It indicate the level state when the termination condition is satisfied. It take either `True` for winning or `False` for losing (Default value is `False`).  
 ### SpriteCounter:
 **Description:**  
 Level is terminated if the number of a certain sprite is less than or equal to a certain value.  
