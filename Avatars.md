@@ -10,6 +10,9 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 ### OngoingAvatar:
 **Description:**  
 **Properties:**  
+### MissileAvatar:
+**Description:**  
+**Properties:**  
 ### OrientedAvatar:
 **Description:**  
 **Properties:**  
