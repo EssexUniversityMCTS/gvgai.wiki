@@ -19,8 +19,8 @@ The Video Game Definition Language (VGDL) is a language design by Tom Schaul, or
 
 VGDL describes games in a very concise manner, each game taking a few dozens of lines of plain text. The definition is divided into four sections. On the right, you can see the definition of the game Sokoban.
 
-- **[SpriteSet:]()** Defines all available sprites for the game, including their parameters and display settings.
-- **[TerminationSet:]()** Specifies the end conditions of the game, indicating whether the player wins or not.
+- **[SpriteSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)** Defines all available sprites for the game, including their parameters and display settings.
+- **[TerminationSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Termination-Conditions)** Specifies the end conditions of the game, indicating whether the player wins or not.
 Sokoban definition.
-- **[InteractionSet:]()** Specifies what events occur when two sprites of a given type collide in the game.
-- **[LevelMapping:]()** Defines relationships between characters, used in the level definitions, and the available sprites. 
+- **[InteractionSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions)** Specifies what events occur when two sprites of a given type collide in the game.
+- **[LevelMapping:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping)** Defines relationships between characters, used in the level definitions, and the available sprites. 
