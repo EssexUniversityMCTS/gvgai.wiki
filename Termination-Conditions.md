@@ -6,3 +6,9 @@ This page shows the current supported termination conditions by the VGDL engine.
 **TimeOut:**  
 
 ## Examples:
+    SpriteCounter stype=avatar limit=0 win=False
+This termination condition states: the player will lose the level, if the number of `avatar` sprite is less than or equal to 0 (No `avatar` sprite in the level).  
+    MultiSpriteCounter stype1=brokenegg stype2=egg limit=1 win=False
+This termination condition states: the player will lose the level, if the number of `brokenegg` and `egg` is equal to 1 (either one of them on the level).  
+    Timeout limit=1500 win=True
+This termination condition states: the player will win the level, if he can survive for 1500 time ticks.
