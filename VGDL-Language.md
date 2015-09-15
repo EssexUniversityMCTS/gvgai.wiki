@@ -1,1 +1,1 @@
-Welcome to the gvgai wiki!
+Welcome to the VGDL Language!
