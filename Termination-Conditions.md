@@ -2,9 +2,9 @@ This page shows the current supported termination conditions by the VGDL engine.
 
 Termination conditions are written in TerminationSet in the game description file. The list of conditions must be in the following format:  
 
-    Condition parameters win=True
-    or
-    Condition parameters win=False
+    TerminationSet
+        Condition parameters win=True
+        Condition parameters win=False
 
 `Condition` is chosen from the following list. Condition parameters should be written afterwards then finally define if the condition is Win state or Lose state. This can be done by assigning the win parameter either to `True` for winning or `False` for losing. If the win property is not written, the engine assign `False` to it. 
 
