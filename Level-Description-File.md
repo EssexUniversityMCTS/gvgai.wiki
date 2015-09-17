@@ -20,6 +20,6 @@ Here is a Level Description File for the first level:
     ww   ww
     wwwwwww
 
-This is transformed to the following level:
+The resulting level will be of 6x7 with surrounding walls and some other game elements in the middle. The following image is the first level of WaterGame:
 
 ![First level from WaterGame](https://dl.dropboxusercontent.com/u/9791999/WaterGameLevelGraphics.png)
