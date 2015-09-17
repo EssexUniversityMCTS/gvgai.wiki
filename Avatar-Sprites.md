@@ -26,3 +26,18 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 - **ammoCost:** How much each bullet cost for shooting (Default value is 1).  
 
 ## Examples:
+    avatar > MovingAvatar img=avatar
+
+The player can move in any direction.  
+
+    pacman > OngoingAvatar img=avatar
+
+The player is always moving in a certain direction unless the other direction is pressed.  
+
+    rogue  > ShootAvatar ammo=weapon stype=sword img=avatar
+
+The player can move around in any direction and can shoot sword sprite in the direction its facing if weapon resource is > 0.  
+
+    cannon > FlakAvatar stype=sam img=avatar
+
+The player can move horizontally and shoot sam sprite.
