@@ -6,7 +6,7 @@ The `LevelMapping` section is written in the following format:
         symbol_1   >   sprite_1
         symbol_2   >   sprite_2 sprite_3
 
-where symbol_1 and symbol_2 can be any single character while sprite_1, sprite_2, and sprite_3 must be sprite names defined in the `SpriteSet` section. The number of sprites on the right hand side can be any amount of numbers.
+where `symbol_1` and `symbol_2` can be any single character while `sprite_1`, `sprite_2`, and `sprite_3` must be sprite names defined in the `SpriteSet` section. The number of sprites on the right hand side can be any amount of numbers.
 
 ## Examples:
 Here is a `LevelMapping` section from a game called WaterGame.
