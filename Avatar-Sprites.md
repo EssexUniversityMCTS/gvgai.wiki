@@ -16,6 +16,7 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 **Properties:**
 - **stype:** The ShootAvatar spawn it every time the player pressed Space key (Default is null which doesn't spawn anything).
 - **ammo:** Its the name of the resource sprite the VGDL must check its value to enable shooting (Default is null which means infinite ammo).  
+
 ### FlakAvatar:
 **Description:** A special type of ShootAvatar but with restriction on its movement (only horizontal movement allowed).  
 **Properties:**  
@@ -23,4 +24,5 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 - **ammo:** Its the name of the resource sprite the VGDL must check its value to enable shooting (Default is null which means infinite ammo).
 - **minAmmo:** The minimum number of ammo the player should have to be able to shoot (Default value is 0).
 - **ammoCost:** How much each bullet cost for shooting (Default value is 1).  
+
 ## Examples:
