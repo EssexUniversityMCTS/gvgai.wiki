@@ -26,3 +26,4 @@ Welcome to GVG-AI
         - [Interactions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions)
         - [Level Mapping](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping)
     - [Level Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Description-File)
+    - [Type Values](https://github.com/EssexUniversityMCTS/gvgai/wiki/Type-Values)
