@@ -1,1 +1,1 @@
-This section is about the first file of VGDL which is the Game Description File
+This section is about the first file of VGDL. This file specifies how the game is played and all the interactions. The file is specified into four sections
