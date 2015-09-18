@@ -69,57 +69,64 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 ***
 
 ### stepBack:
-**Description:**  
-**Properties:**  
+**Description:** undo the last movement of first sprite.  
 
 ### undoAll:
-**Description:**  
-**Properties:**  
+**Description:** undo all actions happened in the last time tick (not only the collided objects).  
 
 ***
 
 ### flipDirection:
-**Description:**  
-**Properties:**  
+**Description:** Change the first sprite orientation to a new random orientation.  
 
 ### reverseDirection:
-**Description:**  
-**Properties:**  
+**Description:** Reverse the first sprite orientation to the opposite direction.  
 
 ### attractGaze:
-**Description:**  
-**Properties:**  
+**Description:** Change the first sprite orientation to be equal to the second sprite orientation.  
 
 ***
 
 ### turnAround:
-**Description:**  
-**Properties:**  
+**Description:** Reverse the first sprite direction to the opposite direction and change the sprite position to one tile below.  
 
 ### wrapAround:
-**Description:**  
-**Properties:**  
+**Description:** Wrap the first sprite around in the game screen.  
 
 ### teleportToExit:
-**Description:**  
-**Properties:**  
+**Description:** Teleport the first object to a certain sprite position defined in the second sprite (Second sprite should be [Portal](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#portal) sprite). If the certain sprite is not found, it will kill the first sprite.   
 
 ### pullWithIt:
-**Description:**  
-**Properties:**  
+**Description:** Move the first sprite the same amount and direction like the second sprite (used for moving platforms).   
 
 ### bounceForward:
-**Description:**  
-**Properties:**  
+**Description:** Push the first sprite one step in same direction of the second sprite.  
 
 ***
 
 ### collectResource:
-**Description:**  
-**Properties:**  
+**Description:** Destroy the first object and change the resource value of the second sprite by the a certain amount (The first sprite must be of type [Resource](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#resource)).  
 
 ### changeResource:
-**Description:**  
+**Description:** Change the a certain resource value in the first sprite by a certain amount.   
 **Properties:**  
+- **resource:** the resource name in the first object.  
+- **value:** the amount of change to that resource.  
 
 ## Examples:
+
+    enemy missile > killSprite scoreChange=1
+
+When an `enemy` sprite collided with a `missile` sprite, the `enemy` sprite will be destroyed and the score will be changed by 1.  
+
+    avatar log    > pullWithIt
+
+When an `avatar` sprite collides with a `log` sprite, both sprites will move in the same direction every update.  
+
+    enemy wall    > reverseDirection
+
+When an `enemy` sprite collides with a `wall` sprite, the `enemy` sprite will reverse its orientation.  
+
+    weapon avatar   > collectResource scoreChange=2
+
+When a `weapon` sprite (`weapon` is a defined as [Resource](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#resource) in the [SpriteSet](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)) collides with an `avatar` sprite, the `weapon` sprite will be destroyed and the `avatar` resource will be updated based on the `weapon` defined parameters.
