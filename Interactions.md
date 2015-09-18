@@ -1,4 +1,9 @@
-interactions
+This section explains the `InteractionSet` section in the [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File). The `InteractionSet` section is responsible for defining the actions that happens when two sprites collides. The defined action affects the first object only. Interactions are written in the following way:
+
+    InteractionSet
+        sprite_1 sprite_2 > interaction parameters
+
+where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters.
 
 ## List of Interactions:
 ### killSprite:
