@@ -1,1 +1,1 @@
-Description File
+This section is about the first file of VGDL which is the Game Description File
