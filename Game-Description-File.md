@@ -1,1 +1,5 @@
-This section is about the first file of VGDL. This file specifies how the game is played and all the interactions. The file is specified into four sections
+This section is about the first file of VGDL. This file specifies how the game is played and all the interactions. The file describes games in a very concise manner, each game taking a few dozens of lines of plain text. The definition is divided into four sections.
+- **[SpriteSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)** Defines all available sprites for the game, including their parameters and display settings.
+- **[TerminationSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Termination-Conditions)** Specifies the end conditions of the game, indicating whether the player wins or not.
+- **[InteractionSet:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions)** Specifies what events occur when two sprites of a given type collide in the game.
+- **[LevelMapping:](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping)** Defines relationships between characters, used in the level definitions, and the available sprites. 
