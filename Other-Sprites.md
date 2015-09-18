@@ -15,6 +15,7 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 
 ### OrientedFlicker:
 **Description:** It is same as Flicker but it hold a direction with it.  
+
 ***
 
 ### RandomNPC:
@@ -42,6 +43,7 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 - **stype1:** the sprite name for the chased sprite.  
 - **stype2:** the sprite name it tries to flee from it.  
 - **prob:** the probability of moving either randomly or like AlternateChaser.  
+
 ***
 
 ### SpawnPoint:
@@ -73,6 +75,7 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 **Properties:**  
 - **stype:** The sprite name for the spawned sprite (Default is null which clones itself).  
 - **spreadprob:** The probability a sprite is spawned in each direction.  
+
 ***
 
 ### Door:
@@ -82,6 +85,7 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 **Description:** A special Door sprite where it saves a sprite name in it which can be used in the `InteractionSet` Section.  
 **Properties:**  
 - **stype:** A sprite name that can be used in the InteractionSet.  
+
 ***
 
 ### Resource:
