@@ -3,82 +3,108 @@ This section explains the `InteractionSet` section in the [Game Description File
     InteractionSet
         sprite_1 sprite_2 > interaction parameters
 
-where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters.
+where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters.  
+  
+Right now the interactions are applied one time each time step. The following list contains all the supported interactions in the current GVG-AI Framework.
+
+## Common Properties:
+
 
 ## List of Interactions:
 ### killSprite:
 **Description:**  
 **Properties:**  
+
 ### killIfHasMore:
 **Description:**  
 **Properties:**  
+
 ### killIfHasLess:
 **Description:**  
 **Properties:**  
+
 ### killIfFromAbove:
 **Description:**  
 **Properties:**  
+
 ### killIfOtherHasMore:
 **Description:**  
 **Properties:**  
+
 ### transformToSingleton:
 **Description:**  
 **Properties:**  
+
 ***
 
 ### spawnIfHasMore:
 **Description:**  
 **Properties:**  
+
 ### spawnIfHasLess:
 **Description:**  
 **Properties:**  
+
 ### cloneSprite:
 **Description:**  
 **Properties:**  
+
 ### transformTo:
 **Description:**  
 **Properties:**  
+
 ***
 
 ### stepBack:
 **Description:**  
 **Properties:**  
+
 ### undoAll:
 **Description:**  
 **Properties:**  
+
 ***
 
 ### flipDirection:
 **Description:**  
 **Properties:**  
+
 ### reverseDirection:
 **Description:**  
 **Properties:**  
+
 ### attractGaze:
 **Description:**  
 **Properties:**  
+
 ***
 
 ### turnAround:
 **Description:**  
 **Properties:**  
+
 ### wrapAround:
 **Description:**  
 **Properties:**  
+
 ### teleportToExit:
 **Description:**  
 **Properties:**  
+
 ### pullWithIt:
 **Description:**  
 **Properties:**  
+
 ### bounceForward:
 **Description:**  
 **Properties:**  
+
 ***
 
 ### collectResource:
 **Description:**  
 **Properties:**  
+
 ### changeResource:
 **Description:**  
 **Properties:**  
