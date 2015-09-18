@@ -13,46 +13,58 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 
 ## List of Interactions:
 ### killSprite:
-**Description:**  
-**Properties:**  
+**Description:** Kill the first sprite.  
 
 ### killIfHasMore:
-**Description:**  
+**Description:** Kill the first sprite if it has a resource value larger than or equal to a certain limit.  
 **Properties:**  
+- **resource:** The resource name used in checking.  
+- **limit:** The limit which the resource is compared with.  
 
 ### killIfHasLess:
-**Description:**  
+**Description:** Kill the first sprite if it has a resource value smaller than or equal to a certain limit.  
 **Properties:**  
+- **resource:** The resource name used in checking.  
+- **limit:** The limit which the resource is compared with.  
 
 ### killIfFromAbove:
-**Description:**  
-**Properties:**  
+**Description:** Kill the first sprite if the second object approached the first object from above (like in Super Mario).   
 
 ### killIfOtherHasMore:
-**Description:**  
+**Description:** Kill the first sprite if the second object has a resource value larger than or equal to a certain limit.  
 **Properties:**  
+- **resource:** The resource name used in checking.  
+- **limit:** The limit which the resource is compared with.  
 
 ### transformToSingleton:
-**Description:**  
+**Description:** It transform all sprites of `stype` to `stype_other` then create a new stype at the collision location.   
 **Properties:**  
+- **stype:** The destroyed sprite name.  
+- **stype_other:** The transformed sprite name.  
 
 ***
 
 ### spawnIfHasMore:
-**Description:**  
+**Description:** Create a new sprite if the first object has a resource value larger than or equal to a certain limit.  
 **Properties:**  
+- **stype:** the spawned sprite name.  
+- **resource:** the resource name used for checking.  
+- **limit:** The limit which the resource is compared with.  
 
 ### spawnIfHasLess:
-**Description:**  
+**Description:** Create a new sprite if the first object has a resource value smaller than or equal to a certain limit.  
 **Properties:**  
+- **stype:** the spawned sprite name.  
+- **resource:** the resource name used for checking.  
+- **limit:** The limit which the resource is compared with.  
 
 ### cloneSprite:
-**Description:**  
-**Properties:**  
+**Description:** Clone the first sprite with same current parameters.   
 
 ### transformTo:
-**Description:**  
+**Description:** change the first sprite into `stype`.  
 **Properties:**  
+- **stype:** the target sprite name to be transformed to.  
 
 ***
 
