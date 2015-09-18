@@ -15,6 +15,8 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 
 ### OrientedFlicker:
 **Description:** It is same as Flicker but it hold a direction with it.  
+**Properties:**  
+- **limit:** number of updates before the flicker object is destroyed.  
 
 ### Missile:
 **Description:** It is a special Passive sprite which moves in a certain direction.  
