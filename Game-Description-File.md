@@ -21,6 +21,28 @@ The following examples will show different game description files for different 
 
     BasicGame
         SpriteSet
+            hole   > Immovable color=DARKBLUE img=hole
+            avatar > MovingAvatar
+            box    > Passive img=box
+            wall   > Immovable img=wall
+        InteractionSet
+            avatar wall > stepBack
+            box avatar  > bounceForward
+            box wall    > undoAll
+            box box     > undoAll
+            box hole    > killSprite scoreChange=1
+        TerminationSet
+            SpriteCounter stype=box limit=0 win=True
+        LevelMapping
+            0 > hole
+            1 > box
+            a > avatar
+            w > wall
+
+The above example is a simplified version of Sokoban game. The avatar tries to destroy all boxes by moving them over a hole.  
+
+    BasicGame
+        SpriteSet
             exit > Door img=exit
             wall > Immovable img=wall
             water > Immovable img=water
@@ -47,25 +69,3 @@ The following examples will show different game description files for different 
             e > exit
 
 This is a game called WaterGame where your goal is to reach the exit without drowning in water. The path towards the exit is always blocked with water and it can be destroyed by pushing box over water.
-
-    BasicGame
-        SpriteSet
-            hole   > Immovable color=DARKBLUE img=hole
-            avatar > MovingAvatar
-            box    > Passive img=box
-            wall   > Immovable img=wall
-        InteractionSet
-            avatar wall > stepBack
-            box avatar  > bounceForward
-            box wall    > undoAll
-            box box     > undoAll
-            box hole    > killSprite scoreChange=1
-        TerminationSet
-            SpriteCounter stype=box limit=0 win=True
-        LevelMapping
-            0 > hole
-            1 > box
-            a > avatar
-            w > wall
-
-The above example is a simplified version of Sokoban game. The avatar tries to destroy all boxes by moving them over a hole.
