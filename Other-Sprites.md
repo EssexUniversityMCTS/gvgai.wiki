@@ -16,6 +16,12 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 ### OrientedFlicker:
 **Description:** It is same as Flicker but it hold a direction with it.  
 
+### Missile:
+**Description:** It is a special Passive sprite which moves in a certain direction.  
+
+### RandomMissile:
+**Description:** It is a special Missile sprite where the direction is selected randomly.  
+
 ***
 
 ### RandomNPC:
@@ -96,3 +102,19 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 - **limit:** The maximum value for the resource that it can't exceed it.  
 
 ## Examples:
+
+    alien   > Bomber stype=bomb prob=0.01 spawnorientation=DOWN img=alien
+
+`alien` is a Bomber sprite that spawn `bomb` sprite downwards with a probability equal to 1%.  
+
+    bullet  > RandomMissile img=bullet
+
+`bullet` is a RandomMissle.  
+
+    gold    > Resource resource=money limit=11 img=gold
+
+`gold` is a Resource sprite which changes `money` value held by the avatar and with maximum of 11.  
+
+    exit    > Door img=goal
+
+`exit` is a Door sprite.
