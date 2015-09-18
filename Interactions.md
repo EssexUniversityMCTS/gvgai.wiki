@@ -3,12 +3,13 @@ This section explains the `InteractionSet` section in the [Game Description File
     InteractionSet
         sprite_1 sprite_2 > interaction parameters
 
-where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters.  
+where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters. At each interaction line `scoreChanged` parameter can be added which takes an integer number that add it to the current score. For example:
+
+   enemy bullet > killSprite scoreChange=1
+
+This line says when an enemy collides with a bullet then kill the enemy and change the score by 1.    
   
-Right now the interactions are applied one time each time step. The following list contains all the supported interactions in the current GVG-AI Framework.
-
-## Common Properties:
-
+One last thing, the current VGDL Engine applies the interaction rules once per time tick. The following list contains all the supported interactions in the current GVG-AI Framework.
 
 ## List of Interactions:
 ### killSprite:
