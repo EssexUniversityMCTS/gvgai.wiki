@@ -3,7 +3,7 @@ This section explains the `InteractionSet` section in the [Game Description File
     InteractionSet
         sprite_1 sprite_2 > interaction parameters
 
-where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters. At each interaction line `scoreChanged` parameter can be added which takes an integer number that add it to the current score. For example:
+where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite section, `interaction` is the action taken place over `sprite_1` due to the collision followed by its parameters. At each interaction line `scoreChanged` parameter can be added which takes an integer number that add it to the current score. For example:  
 
    enemy bullet > killSprite scoreChange=1
 
