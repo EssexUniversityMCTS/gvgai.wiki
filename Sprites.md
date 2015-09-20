@@ -14,7 +14,7 @@ Sprites are defined in the form of tree structure like XML files but using inden
             sprite_2 > type_1 parameters
             sprite_3 > type_2 parameters
 
-`sprite_2` and `sprite_3` can be referred as `sprite_1` at any place in the script. This is useful to reduce the number of redundant (Interaction)[https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions] rules. For example:  
+`sprite_2` and `sprite_3` can be referred as `sprite_1` at any place in the script. This is useful to reduce the number of redundant [Interaction](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions) rules. For example:  
 
     InteractionSet
         sprite_1 sprite_6 > interaction
