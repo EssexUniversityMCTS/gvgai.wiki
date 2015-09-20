@@ -26,8 +26,8 @@ The above means when `sprite_2` or `sprite_3` (as `sprite_1` is defined as `spri
 
 The above conditions says if number of `sprite_1` in the current level is less than or equal to 0 then level is won. Since `sprite_1` can be `sprite_2` or `sprite_3` so this means if the number of both sprites not just a single one. One last thing about the tree structure that user can give the group certain parameter or type, for example `sprite_5` and `sprite_6` can be called `sprite_4` and both of them of type `type_3`.  
 
-     SpriteSet
-         sprite_4 > type_3
+    SpriteSet
+        sprite_4 > type_3
             sprite_5 > parameters
             sprite_6 > parameters
 
