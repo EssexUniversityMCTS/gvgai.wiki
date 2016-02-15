@@ -25,8 +25,11 @@ The Observation objects are persisitent. This is, the same Java object will repr
 <td>ArrayList&lt;Observation&gt;[] getNPCPositions(Vector2d)</td>
 </tr>
 <tr>
-<td>ArrayList&lt;Observation&gt;[] getImmovablePositions() <hr> ArrayList&lt;Observation&gt;[] getImmovablePositions(Vector2d) </td>
-<td> Returns a list of observations of immovable sprites in the game. As there can be immovable sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+<td>ArrayList&lt;Observation&gt;[] getImmovablePositions()</td>
+<td rowspan="2"> Returns a list of observations of immovable sprites in the game. As there can be immovable sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+</tr>
+<tr>
+<td>ArrayList&lt;Observation&gt;[] getImmovablePositions(Vector2d)</td>
 </tr>
 <tr>
 <td>ArrayList&lt;Observation&gt;[] getMovablePositions() <hr> ArrayList&lt;Observation&gt;[] getMovablePositions(Vector2d)</td>
