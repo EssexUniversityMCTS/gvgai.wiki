@@ -12,7 +12,7 @@ Welcome to GVG-AI
         - Random
         - Constructive
         - Genetic Algorithm
-    - Forward Model and State Observation
+    - [Forward Model and State Observation](https://github.com/EssexUniversityMCTS/gvgai/wiki/Forward-Model-and-State-Observation)
         - State
         - Game
         - Avatar
