@@ -10,7 +10,7 @@ The Observation objects are persisitent. This is, the same Java object will repr
 <td colspan="2">&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
-<tr>
+<tr rowspan="2">
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
