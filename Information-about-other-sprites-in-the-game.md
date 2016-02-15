@@ -1,0 +1,23 @@
+The rest of the functions of the StateObservation class can be used to retrieve information of the current state of the game. This class provides information about the game (score, winner, game tick, available actions), the avatar (position, resources, speed orientation) and past events. The other information the StateObservation class provides revolves around Observation objects. An Observation is an object that represents a sprite on the screen, and it contains information about its position, ID, unique type of sprite and category (if it is an NPC, static, resource, etc. object). These observations can be accessed in two different ways:
+
+ - **Observation grid:** The observations can be accessed via (x,y) coordinates, retrieving a list of observations present in a given position. Note that the same observation can occupy more than one grid cell. See the "getObservationGrid()" method below.
+ - **Observation lists:** Observations can be also retrieved via their category (see the "getXXXPositions()" methods below). This allows to obtain all observations of a given category (i.e. NPCs), and optionally they can be returned sorted by distance to a arbitrary position passed by parameter.
+
+The Observation objects are persisitent. This is, the same Java object will represent the same Observation both in the grid and in the list, and also in different time steps. Here are the most important methods of StateObservation: 
+
+<table>
+<tr>
+<td colspan="2">&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</table>
