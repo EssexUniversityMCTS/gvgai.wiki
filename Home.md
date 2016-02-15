@@ -19,7 +19,7 @@ Welcome to GVG-AI
         - [Information about events happened in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-events-happened-in-the-game)
         - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
     - Game Description and Game Analyzer
-    - Competition Specifications
+    - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - Planning Track
         - Level Generation Track
 - [VGDL Language](https://github.com/EssexUniversityMCTS/gvgai/wiki/VGDL-Language)
