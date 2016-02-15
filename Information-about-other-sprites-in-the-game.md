@@ -8,7 +8,8 @@ The Observation objects are persisitent. This is, the same Java object will repr
 <table>
 <thead>
 <tr>
-<td align="center" colspan="2"> <b>State Observation</b> functions: (StateObservation class), querying the observations.</td>
+<td><b>State Observation functions</b></td>
+<td><b>Decription</b></td>
 </tr> 
 </thead>
 
