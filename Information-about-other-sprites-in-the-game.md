@@ -7,14 +7,14 @@ The Observation objects are persisitent. This is, the same Java object will repr
 
 <table>
 <thead>
-<tr>
+<tr align="center">
 <td><b>State Observation functions</b></td>
 <td><b>Decription</b></td>
 </tr> 
 </thead>
 
 <tbody><tr>
-<td width="20%">ArrayList&lt;Observation&gt;[][] getObservationGrid()</td>
+<td>ArrayList&lt;Observation&gt;[][] getObservationGrid()</td>
 <td>Returns a grid with all observations in the level, accessible by the x,y coordinates of the grid. Each grid cell has a width and height of getBlockSize() pixels. Each cell contains a list with all observations in that position. Note that the same observation may occupy more than one grid cell.</td>
 </tr>
 <tr>
