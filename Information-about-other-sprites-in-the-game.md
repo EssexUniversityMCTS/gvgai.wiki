@@ -5,7 +5,7 @@ The rest of the functions of the StateObservation class can be used to retrieve 
 
 The Observation objects are persisitent. This is, the same Java object will represent the same Observation both in the grid and in the list, and also in different time steps. Here are the most important methods of StateObservation:
 
-<table border="1" cellpadding="10">
+<table>
 <thead>
 <tr>
 <td align="center" colspan="2"> <b>State Observation</b> functions: (StateObservation class), querying the observations.</td>
