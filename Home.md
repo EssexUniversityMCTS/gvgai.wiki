@@ -13,11 +13,11 @@ Welcome to GVG-AI
         - Constructive
         - Genetic Algorithm
     - [Forward Model and State Observation](https://github.com/EssexUniversityMCTS/gvgai/wiki/Forward-Model-and-State-Observation)
-        - State
-        - Game
-        - Avatar
-        - Events
-        - Observations
+        - [Advancing and copying the state](https://github.com/EssexUniversityMCTS/gvgai/wiki/Advancing-and-copying-the-state)
+        - [Querying the state of the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Querying-the-state-of-the-game)
+        - [Information about the state of the Avatar](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-the-state-of-the-Avatar)
+        - [Information about events happened in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-events-happened-in-the-game)
+        - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
     - Game Description and Game Analyzer
     - General Specifications
 - [VGDL Language](https://github.com/EssexUniversityMCTS/gvgai/wiki/VGDL-Language)
