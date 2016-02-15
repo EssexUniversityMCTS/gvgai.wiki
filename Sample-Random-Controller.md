@@ -1,5 +1,6 @@
 This is, as simple as it can get, a completely functional controller for GVG-AI. It just returns a random action to be executed in the next game cycle:
-`package random; //The package name is the same as the username in the web.
+`
+package random; //The package name is the same as the username in the web.
 
 public class Agent extends AbstractPlayer {
 
@@ -24,4 +25,5 @@ public class Agent extends AbstractPlayer {
         //Return the action.
         return action;
     }
-}`
+}
+`
