@@ -7,16 +7,10 @@ The Observation objects are persisitent. This is, the same Java object will repr
 
 <table>
 <tr>
-<td colspan="2">&nbsp;</td>
-<td>&nbsp;</td>
+<td>ArrayList<Observation>[] getNPCPositions()</td>
+<td rowspan="2">Returns a list of observations of NPC in the game. As there can be NPCs of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
 </tr>
 <tr>
-<td rowspan="2">&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>ArrayList<Observation>[] getNPCPositions(Vector2d)</td>
 </tr>
 </table>
