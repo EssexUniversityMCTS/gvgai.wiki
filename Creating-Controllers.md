@@ -1,5 +1,5 @@
 You can create a controller for the GVG-AI competition just by creating a Java class that inherits from core.player.AbstractPlayer.java. This class must be named Agent.java and **its package must be the same as the username** you used to register to this website (this is in order to allow the server to run your controller when you submit). This class must implement two public methods:
-    - **public Agent(StateObservation so, ElapsedCpuTimer elapsedTimer):** the constructor of the class.
+   - **public Agent(StateObservation so, ElapsedCpuTimer elapsedTimer):** the constructor of the class.
     - **public Types.ACTIONS act(StateObservation stateObs, ElapsedCpuTimer elapsedTimer):** the function called every game cycle to retrieve an action from the controller.
 
 As you can see, both methods receive two parameters:
