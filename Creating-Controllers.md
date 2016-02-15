@@ -9,3 +9,9 @@ As you can see, both methods receive two parameters:
 Finally, the method act returns an action of the enum type Types.ACTIONS. The typical values for this type are: ACTION_NIL, ACTION_UP, ACTION_LEFT, ACTION_DOWN, ACTION_RIGHT and ACTION_USE. The first element indicates no action, the next four indicate movement actions, and the last one is used to execute an action (depending on the game, this could mean different things).
 
 Be aware that not all games will allow the agent to execute all actions of the type Types.ACTIONS. It is the agent's responsibility to return an action that is allowed for the game being played at the moment. The list of available actions for the given game can be obtained calling the StateObservation method getAvailableActions(), that returns an object of type ArrayList<Types.ACTIONS>.
+
+The following pages show different sample controllers that can help you get started with your controller:
+ - [Sample Random Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller)
+ - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
+ - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
+ - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
