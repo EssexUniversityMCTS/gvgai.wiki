@@ -4,10 +4,10 @@ Welcome to GVG-AI
 - GVG Framework
     - Code
     - [Creating Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)
-        - Random
-        - One Step Look-Ahead
-        - Genetic Algorithm
-        - Monte Carlo Tree Search
+        - [Sample Random Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller)
+        - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
+        - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
+        - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
     - Creating Level Generators
         - Random
         - Constructive
