@@ -1,5 +1,3 @@
-Welcome to GVG-AI
-
 ## Table of Content:
 - GVG Framework
     - Code
