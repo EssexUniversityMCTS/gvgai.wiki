@@ -1,7 +1,7 @@
 Welcome to GVG-AI
 
 ## Table of Content:
-- GVG-AI Framework
+- GVG Framework
     - Code
     - Creating Controller
     - Sample Controller
@@ -9,12 +9,18 @@ Welcome to GVG-AI
         - One Step Look-Ahead
         - Genetic Algorithm
         - Monte Carlo Tree Search
+    - Creating Level Generator
+    - Sample Level Generator
+        - Random
+        - Constructive
+        - Genetic Algorithm
     - Forward Model and State Observation
         - State
         - Game
         - Avatar
         - Events
         - Observations
+    - Game Description and Game Analyzer
     - General Specifications
 - [VGDL Language](https://github.com/EssexUniversityMCTS/gvgai/wiki/VGDL-Language)
     - [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File)
