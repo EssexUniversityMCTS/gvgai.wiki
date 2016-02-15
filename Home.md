@@ -4,7 +4,7 @@ Welcome to GVG-AI
 - GVG Framework
     - Code
     - Creating Controller
-    - Sample Controller
+    - [Sample Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)
         - Random
         - One Step Look-Ahead
         - Genetic Algorithm
