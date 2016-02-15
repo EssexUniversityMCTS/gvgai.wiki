@@ -32,19 +32,31 @@ The Observation objects are persisitent. This is, the same Java object will repr
 <td>ArrayList&lt;Observation&gt;[] getImmovablePositions(Vector2d)</td>
 </tr>
 <tr>
-<td>ArrayList&lt;Observation&gt;[] getMovablePositions() <hr> ArrayList&lt;Observation&gt;[] getMovablePositions(Vector2d)</td>
-<td> Returns a list of observations of sprites that move, but are NOT NPCs in the game. As there can be movable sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+<td>ArrayList&lt;Observation&gt;[] getMovablePositions()</td>
+<td rowspan="2"> Returns a list of observations of sprites that move, but are NOT NPCs in the game. As there can be movable sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
 </tr>
 <tr>
-<td>ArrayList&lt;Observation&gt;[] getResourcesPositions() <hr> ArrayList&lt;Observation&gt;[] getResourcesPositions(Vector2d)</td>
-<td> Returns a list of observations of resources in the game. As there can be resources of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+<td>ArrayList&lt;Observation&gt;[] getMovablePositions(Vector2d)</td>
 </tr>
 <tr>
-<td>ArrayList&lt;Observation&gt;[] getPortalsPositions() <hr> ArrayList&lt;Observation&gt;[] getPortalsPositions(Vector2d)</td>
-<td> Returns a list of observations of portals in the game. As there can be portals of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+<td>ArrayList&lt;Observation&gt;[] getResourcesPositions()</td>
+<td rowspan="2"> Returns a list of observations of resources in the game. As there can be resources of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
 </tr>
 <tr>
-<td>ArrayList&lt;Observation&gt;[] getFromAvatarSpritesPositions() <hr> ArrayList&lt;Observation&gt;[] getFromAvatarSpritesPositions(Vector2d)</td>
-<td> Returns a list of observations of sprites created by the avatar (usually, by applying the action Types.ACTIONS.ACTION_USE). As there can be sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation, and if a vector is passed as a parameter, the list is ordered asc. by distance to the reference passed. Each Observation holds the position, sprite type id and sprite id of that particular sprite.</td>
+<td>ArrayList&lt;Observation&gt;[] getResourcesPositions(Vector2d)</td>
+</tr>
+<tr>
+<td>ArrayList&lt;Observation&gt;[] getPortalsPositions()</td>
+<td rowspan="2"> Returns a list of observations of portals in the game. As there can be portals of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation. Each Observation holds the position, sprite type id and sprite id of that particular sprite. If a vector is passed as parameter, the observations are returned in ascending order according to the distance to that point.</td>
+</tr>
+<tr>
+<td>ArrayList&lt;Observation&gt;[] getPortalsPositions(Vector2d)</td>
+</tr>
+<tr>
+<td>ArrayList&lt;Observation&gt;[] getFromAvatarSpritesPositions()</td>
+<td rowspan="2">Returns a list of observations of sprites created by the avatar (usually, by applying the action Types.ACTIONS.ACTION_USE). As there can be sprites of different type, each entry in the array corresponds to a sprite type. Every ArrayList contains a list of objects of type Observation, and if a vector is passed as a parameter, the list is ordered asc. by distance to the reference passed. Each Observation holds the position, sprite type id and sprite id of that particular sprite.</td>
+</tr>
+<tr>
+<td>ArrayList&lt;Observation&gt;[] getFromAvatarSpritesPositions(Vector2d)</td>
 </tr>
 </tbody></table>
