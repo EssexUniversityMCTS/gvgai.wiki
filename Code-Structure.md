@@ -4,12 +4,14 @@ The code provided to create controllers is divided into Java packages. These inc
  - core: Contains the main code of the vgdl framework. It is subdivided into other packages:
      - competition: Contains some parameters for runs in the competition.
      - content: Contains classes involved in creating sprites (entities) for the games.
-     - game: Classes for the game being played, forward model and observation of the current state.
-     - player Contains the class that all agents must inherit from: AbstractPlayer.java.
-     - termination> Classes for game termination conditions, according to VGDL game definitions.
+     - game: Classes for the game being played, game description class, forward model and observation of the current state.
+     - generator: Contains the class that all the generators must inherit from AbstractLevelGenerator.java.
+     - player: Contains the class that all agents must inherit from AbstractPlayer.java.
+     - termination: Classes for game termination conditions, according to VGDL game definitions.
      - Package core also contains other classes for parsing VGDL games, such as VGDLParser.java, VGDLFactory.java and VGDLRegistry.java. It also contains the base class of all existing sprites (VGDLSprite.java) and the class in charge of the graphics (VGDLViewer.java).
+ - levelGenerators: Contains the Sample Level Generators distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
  - ontology: Contains definitions for all sprites (sub-package sprites), avatar types (avatar), physics types (physics) and collision effects (effects).
- - tools: This package includes some useful classes as timers, file input/output functionalty, keyboard handlers, vectors and statistical helpers.
+ - tools: This package includes some useful classes as timers, file input/output functionalty, keyboard handlers, vectors, game analyzing functions, level mapping helpers and statistical helpers.
  - Test.java This is the main test file to run the vgdl framework. It uses methods of the class ArcadeMachine.java. In particular, you can execute the framework in the following ways:
      1. Play a game/level as a human (ArcadeMachine.playOneGame(...)).
      2. Play a game/level with a controller (ArcadeMachine.runOneGame(...)).
