@@ -1,6 +1,6 @@
 ## Table of Content:
 - GVG Framework
-    - Code
+    - [Code Structure](https://github.com/EssexUniversityMCTS/gvgai/wiki/Code-Structure)
     - [Creating Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)
         - [Sample Random Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller)
         - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
