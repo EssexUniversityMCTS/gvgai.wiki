@@ -9,7 +9,7 @@ The code provided to create controllers is divided into Java packages. These inc
      - player: Contains the class that all agents must inherit from AbstractPlayer.java.
      - termination: Classes for game termination conditions, according to VGDL game definitions.
      - Package core also contains other classes for parsing VGDL games, such as VGDLParser.java, VGDLFactory.java and VGDLRegistry.java. It also contains the base class of all existing sprites (VGDLSprite.java) and the class in charge of the graphics (VGDLViewer.java).
- - levelGenerators: Contains the Sample Level Generators distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
+ - levelGenerators: Contains the [Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Level-Generators) distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
  - ontology: Contains definitions for all sprites (sub-package sprites), avatar types (avatar), physics types (physics) and collision effects (effects).
  - tools: This package includes some useful classes as timers, file input/output functionalty, keyboard handlers, vectors, game analyzing functions, level mapping helpers and statistical helpers.
  - Test.java This is the main test file to run the vgdl framework. It uses methods of the class ArcadeMachine.java. In particular, you can execute the framework in the following ways:
@@ -17,3 +17,5 @@ The code provided to create controllers is divided into Java packages. These inc
      2. Play a game/level with a controller (ArcadeMachine.runOneGame(...)).
      3. Replay a game/level from an action file, obtained in a previous run (ArcadeMachine.replayGame(...)).
      4. Play a game in N levels, M times each (ArcadeMachine.runGames(...)). This execution mode provides statistical information in the games played.
+     5. Generate a level for a certain game using certain level generator and save the result in a file.
+     6. Play a generated level for a certain game that was generated before.
