@@ -7,9 +7,9 @@
         - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
         - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
     - Creating Level Generators
-        - Random
-        - Constructive
-        - Genetic Algorithm
+        - Sample Random Level Generator
+        - Sample Constructive Level Generator
+        - Sample Genetic Algorithm Level Generator
     - [Forward Model and State Observation](https://github.com/EssexUniversityMCTS/gvgai/wiki/Forward-Model-and-State-Observation)
         - [Advancing and copying the state](https://github.com/EssexUniversityMCTS/gvgai/wiki/Advancing-and-copying-the-state)
         - [Querying the state of the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Querying-the-state-of-the-game)
