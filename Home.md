@@ -19,7 +19,7 @@
     - Game Description and Game Analyzer
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - [Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Planning-Track-Specifications)
-        - Level Generation Track Specifications
+        - [Level Generation Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Generation-Track-Specifications)
 - [VGDL Language](https://github.com/EssexUniversityMCTS/gvgai/wiki/VGDL-Language)
     - [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File)
         - [Sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)
