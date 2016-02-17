@@ -5,6 +5,12 @@ You can create a level generator by creating a class called LevelGenerator.java 
 Also you can use your own level mapping but you need to implement the following function:
  - **public HashMap<Character, ArrayList<String>> getLevelMapping():** this function should return a hashmap that helps decode the current generated level.
 
+Both required functions are supplied with the following objects:
+ - **GameDescription game:**
+ - **ElapsedCpuTimer elapsedTimer:** The ElapsedCpuTimer is an class that allows querying for the remaining CPU time the generator has to return a level. You can query for the number of milliseconds passed since the method was called (elapsedMillis()) or the remaining time until the timer runs out (remainingTimeMillis()). Exiting these functions after the timer has finished (when remainingTimeMillis() ≤ 0) would make this generator to be disqualified in the game being played.
+
+The **generateLevel** function should return a string that describe the generated level. The number of rows describe the height of the level, while the maximum length of the row is considered the width of the level. Each character describes all the objects positioned at this tile position. The characters can be decoded using the level mapping supplied by the **GameDescription** object. If you want to use your own characters you should supply a **getLevelMapping** function.
+
 The next pages show some sample level generators that could be found with the framework:
  - [Sample Random Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Level-Generator)
  - [Sample Constructive Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Constructive-Level-Generator)
