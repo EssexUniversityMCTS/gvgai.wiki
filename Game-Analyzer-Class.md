@@ -1,1 +1,4 @@
-TODO
+The following pages describes the functionality of GameAnalyzer class supported by the framework. GameAnalayzer supports different functions that can help you in understanding the different game sprites. This is the list of the functions supported:
+ - Get sprite categories
+ - Get score range
+ - Get sprite features
