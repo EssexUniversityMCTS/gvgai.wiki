@@ -18,11 +18,9 @@
         - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
     - [Game Description Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-Class)
         - Retrieve different game sprites
-        - Retrieve avatar available actions
         - Generate a test level and forward model
         - Retrieve the interaction between different sprites
-        - Retrieve the termination conditions
-        - Retrieve the Level Mapping
+        - Retrieve the general game features
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
         - Get sprite categories
         - Get score range
