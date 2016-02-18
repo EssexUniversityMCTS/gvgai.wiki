@@ -10,8 +10,8 @@ GameDescription class allows level generator to test their levels. It transforms
 
 <tbody>
 <tr>
-<td rowspan="2">StateObservation testLevel(String level)</td>
-<td>This function takes a level string and transform it using either the main level mapping hashmap or the supplied hashmap to construct a level and return </td>
+<td>StateObservation testLevel(String level)</td>
+<td rowspan="2">This function takes a level string and transform it using either the main level mapping hashmap or the supplied hashmap to construct a level and return </td>
 </tr>
 <tr>
 <td>StateObservation testLevel(String level, HashMap<Character, ArrayList<String>> charMapping)</td>
