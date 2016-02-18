@@ -16,14 +16,15 @@
         - [Information about the state of the Avatar](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-the-state-of-the-Avatar)
         - [Information about events happened in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-events-happened-in-the-game)
         - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
-    - [Game Description](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description)
+    - [Game Description Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-Class)
         - Retrieve different game sprites
         - Retrieve avatar available actions
         - Generate a test level and forward model
         - Retrieve the interaction between different sprites
         - Retrieve the termination conditions
         - Retrieve the Level Mapping
-    - [Game Analyzer](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer)
+    - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
+    - [Level Mapping Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping-Class)
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - [Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Planning-Track-Specifications)
         - [Level Generation Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Generation-Track-Specifications)
