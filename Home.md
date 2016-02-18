@@ -24,6 +24,9 @@
         - Retrieve the termination conditions
         - Retrieve the Level Mapping
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
+        - Get sprite categories
+        - Get score range
+        - Get sprite features
     - [Level Mapping Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping-Class)
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - [Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Planning-Track-Specifications)
