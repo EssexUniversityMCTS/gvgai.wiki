@@ -14,7 +14,7 @@ GameDescription class allows level generator to test their levels. It transforms
 <td rowspan="2">This function takes a level string and transform it using either the main level mapping hashmap or the supplied hashmap to construct a StateObservation object. The StateObservation object can be used to simulate the level and evaluate it.</td>
 </tr>
 <tr>
-<td>StateObservation testLevel(String level, HashMap<Character, ArrayList<String>> charMapping)</td>
+<td>StateObservation testLevel(String level, HashMap\<Character, ArrayList\<String>> charMapping)</td>
 </tr>
 </tbody>
 </table>
