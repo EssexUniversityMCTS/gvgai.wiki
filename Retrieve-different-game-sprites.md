@@ -2,7 +2,7 @@ The GameDescription class provided to the generator give access to retrieve all 
 
 | GameDescription class | Description |
 | --- | --- |
-| ArrayList<SpriteData> getAvatar() | Get a list of all avatar sprites listed in the current game |
+| ArrayList\<SpriteData> getAvatar() | Get a list of all avatar sprites listed in the current game |
 | ArrayList<SpriteData> getNPC() | Get a list of all npc sprites listed in the current game |
 | ArrayList<SpriteData> getResource() | Get a list of all resource sprites listed in the current game |
 | ArrayList<SpriteData> getPortal() | Get a list of all portals sprites listed in the current game |
