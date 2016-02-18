@@ -24,7 +24,7 @@
         - Get sprite categories
         - Get score range
         - Get sprite features
-    - [Sprite and Termination Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite-and-Termination-Data-Class)
+    - [Sprite, Termination, and Interaction Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite,-Termination,-and-Interaction-Data-Class)
     - [Level Mapping Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping-Class)
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - [Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Planning-Track-Specifications)
