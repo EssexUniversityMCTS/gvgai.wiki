@@ -8,4 +8,3 @@ The GameDescription class provided to the generator give access to retrieve all 
 | ArrayList\<SpriteData> getPortal() | Get a list of all portals sprites listed in the current game |
 | ArrayList\<SpriteData> getMoving() | Get a list of all moving sprites listed in the current game |
 | ArrayList\<SpriteData> getAllSpriteData() | Get a list of all defined sprites in the current game |
-| ArrayList\<Types.ACTIONS> getAvailableActions(boolean includeNIL) | Get all the allowed actions to the player avatar in the current game. The input variable will either allow adding ACTIONS.ACTION_NIL to the list or not |
