@@ -16,8 +16,8 @@
         - [Information about the state of the Avatar](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-the-state-of-the-Avatar)
         - [Information about events happened in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-events-happened-in-the-game)
         - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
-    - Game Description
-    - Game Analyzer
+    - [Game Description](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description)
+    - [Game Analyzer](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer)
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
         - [Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Planning-Track-Specifications)
         - [Level Generation Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Generation-Track-Specifications)
