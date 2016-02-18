@@ -17,7 +17,7 @@
         - [Information about events happened in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-events-happened-in-the-game)
         - [Information about other sprites in the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Information-about-other-sprites-in-the-game)
     - [Game Description Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-Class)
-        - Retrieve different game sprites
+        - [Retrieve different game sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-different-game-sprites)
         - Generate a test level and forward model
         - Retrieve the interaction between different sprites
         - Retrieve the general game features
