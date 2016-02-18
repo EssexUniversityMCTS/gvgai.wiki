@@ -19,8 +19,7 @@
     - [Game Description Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-Class)
         - [Retrieve different game sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-different-game-sprites)
         - [Generate a test level and forward model](https://github.com/EssexUniversityMCTS/gvgai/wiki/Generate-a-test-level-and-forward-model)
-        - Retrieve the interaction between different sprites
-        - Retrieve the general game features
+        - Retrieve sprite features and interactions
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
         - Get sprite categories
         - Get score range
