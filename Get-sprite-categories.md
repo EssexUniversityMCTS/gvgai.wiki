@@ -9,4 +9,7 @@ The GameAnalyzer class help you to retrieve more information about the game spri
 | ArrayList<String> getGoalSprites() | Return a list of all sprites that are found in the termination condition. |
 | ArrayList<String> getOtherSprites() | Return a list of all sprites that are not any of the above. |
 
-All categories are mutually exclusive except for **Goal Sprites**. As any object can be a goal sprite and any other category at the same time. For example: `SpriteCounter stype=pacman limit =0 win=false` pacman here is an avatar sprite and at same time goal sprite. 
+All categories are mutually exclusive except for **Goal Sprites**. As any object can be a goal sprite and any other category at the same time. 
+For example: 
+`SpriteCounter stype=pacman limit =0 win=false` 
+pacman here is an avatar sprite and at same time goal sprite. 
