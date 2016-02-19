@@ -31,13 +31,13 @@ Success! You installed eclipse on your system and installed the appropriate vers
     * Then go to File->Import...->SVN->Project from SVN and enter the repository URL https://github.com/EssexUniversityMCTS/gvgai to the form, together with your github.com account name and password. Don't worry about your credentials, they go directly to the github.com server to get the repository content. However if would recommend you to save the credentials in eclipse too, because otherwise you have to enter your credentials every time you commit changes to the repository. To do that, check the 'Save authentication' box right below the password field. Click Next. (It might be that you are asked to install a connector, install the newest version of SVNKit.)
     * Click Finish on the next view called 'Select resource'.
     * You will be asked how you want to checkout the project: Select 'Find projects in the children of the selected resource' and click 'Finish'.
-    * It will find the project 'GVG-AI-2015', click finish to put the project into your workspace.
+    * It will find the project 'gvgai', click finish to put the project into your workspace.
 * If you installed egit, then continue here:
     * Then go to File->Import...->Git->Project from Git, select clone from URI and enter the repository URL https://github.com/EssexUniversityMCTS/gvgai.git to the form, together with your github.com account name and password. Don't worry about your credentials, they go directly to the github.com server to get the repository content. However if would recommend you to save the credentials in eclipse too, because otherwise you have to enter your credentials every time you commit changes to the repository. To do that, check the 'Store in Secure Store' box right below the password field. Click Next.
     * Click Next on the next view called 'branch selection'. You will get the master branch which is the main branch we will be working on.
-    * Click Next on the next view called 'Local destination'. This will store the project in your home folder in 'git/GVG-AI-2015'.
+    * Click Next on the next view called 'Local destination'. This will store the project in your home folder in 'git/gvgai'.
     * You will be asked how you want to checkout the project: Select 'Import existing projects' and click 'Next'.
-    * It will find the project 'GVG-AI', click finish to put the project into your workspace.
+    * It will find the project 'gvgai', click finish to put the project into your workspace.
 
 ### (Optional, but handy): Add the Java source and Javadoc to the dependency (gvgai.jar)
 * In your Eclipse 'Package Explorer' view (usually located left in the window, or find it through Window->Show View->Other...->Java->Package Explorer), select the file `gvgai.jar` with the right mouse button and choose Properties.
@@ -47,7 +47,7 @@ Success! You installed eclipse on your system and installed the appropriate vers
 You made it! The project GVG-AI is imported to your eclipse IDE!
 
 ### Run the Controller Test Runner
-* In eclipse in the left panel called 'Package Explorer' (or find it through Window->Show View->Other...->Java->Package Explorer), select the 'GVG-AI-2015' project which is the project we just imported.  Click on Run->Run as...->Java Application (you can also do that with the little down arrow aside the Green button with the right arrow in the toolbar above). It will ask you what you want to run, where you should click on 'Runner - main'. This will start the GVG-AI framework with the the Random Movement Controller and test it against multiple games and levels.
+* In eclipse in the left panel called 'Package Explorer' (or find it through Window->Show View->Other...->Java->Package Explorer), select the 'gvgai' project which is the project we just imported.  Click on Run->Run as...->Java Application (you can also do that with the little down arrow aside the Green button with the right arrow in the toolbar above). It will ask you what you want to run, where you should click on 'Runner - main'. This will start the GVG-AI framework with the the Random Movement Controller and test it against multiple games and levels.
 * In case it does not run but says something about a wrong class version instead, your eclipse IDE chose the wrong default JDK to compile and run the Java code. We fix this as follows:
     * Go to Eclipse->Preferences (Mac) or Window->Preferences
     * Then you go to Java->Installed JREs
