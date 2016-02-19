@@ -3,7 +3,7 @@ You can create a level generator by creating a class called LevelGenerator.java 
  - **public String generateLevel(GameDescription game, ElapsedCpuTimer elapsedTimer):** this function is responsible for generating a level for the supplied game. The generated level should be returned in form of string where each character should be from the level mapping section.
 
 Also you can use your own level mapping but you need to implement the following function:
- - **public HashMap<Character, ArrayList<String>> getLevelMapping():** this function should return a hashmap that helps decode the current generated level.
+ - **public HashMap\<Character, ArrayList\<String>> getLevelMapping():** this function should return a hashmap that helps decode the current generated level.
 
 Both required functions are supplied with the following objects:
  - **GameDescription game:** The GameDescription is a class that allows querying about the current game sprites such as avatar sprites (getAvatar()), movable sprites (getMoving()), ...etc. Also, you can get the interaction between any two sprites (getInteraction(String stype1, String stype2)), available actions for the agent (getAvailableActions()), termination conditions (getTerminationConditions()), level mapping (getLevelMapping()), and forward model to use it to test a certain level (testLevel(String level)).
