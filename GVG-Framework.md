@@ -1,1 +1,1 @@
-TODO
+GVG Framework is an java framework that can parse and decode Video Game Description Language (VGDL). It also allow integrating level
