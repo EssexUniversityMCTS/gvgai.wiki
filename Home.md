@@ -21,7 +21,7 @@
         - [Generate a test level and forward model](https://github.com/EssexUniversityMCTS/gvgai/wiki/Generate-a-test-level-and-forward-model)
         - [Retrieve game features and interactions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-game-features-and-interactions)
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
-        - Get sprite categories
+        - [Get sprite categories](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-sprite-categories)
         - Get score range
         - Get sprite features
     - [Sprite, Termination, and Interaction Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite,-Termination,-and-Interaction-Data-Class)
