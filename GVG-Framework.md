@@ -4,7 +4,7 @@ The following pages describe the whole framework. It describes in details the [V
 
 The following section is written by [Benlot](https://github.com/benelot) which will help everyone to setup the framework with [Eclipse IDE](https://eclipse.org/downloads/):
 
-# Install Java Development Kit (JDK):
+### Install Java Development Kit (JDK):
 As we want to compile Java source code into its byte-code format, we need a JDK on your computer. Don't confuse it with the Java Runtime Environment (JRE) which is most surely already on your system. A JRE is for running Java byte-code (the executable so to say), and a JDK is to compile the human-readable Java source code into the executable byte-code format. A JDK usually contains a JRE, so you do not need to have installed both. So let's go!
 
 * We need Java 7 as required by the GVG-AI framework, and it is recommended to get the one from Oracle in [the GVG-AI specs](http://www.gvgai.net/specs.php). So go to [the Oracle Downloads website](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html) and download the JDK for your OS.
