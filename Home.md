@@ -22,7 +22,7 @@
         - [Retrieve game features and interactions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-game-features-and-interactions)
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
         - [Get sprite categories](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-sprite-categories)
-        - Get game and sprite features
+        - [Get game and sprite features](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-game-and-sprite-features)
     - [Sprite, Termination, and Interaction Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite,-Termination,-and-Interaction-Data-Class)
     - [Level Mapping Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Mapping-Class)
     - [Competition Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Competition-Specification)
