@@ -9,7 +9,7 @@ The level generator utilizes the information provided by the _GameAnalyzer_ to g
 
 2. **Build a Level Layout:** This step only takes place when there are solid sprites. It picks a random solid sprite and surrounds the level with that sprite. Based on the calculated solid percentage it fills the internal level with solid sprites that are connected to each other without blocking any area.
 
-3. **dd an Avatar Sprite:** This step places a randomly picked avatar sprite to a random free location.
+3. **Add an Avatar Sprite:** This step places a randomly picked avatar sprite to a random free location.
 
 4. **Add Harmful Sprites:** This step adds harmful sprites to the game based on the calculated harmful percentage. If the harmful sprite is a moving sprite, the generator chooses a free location away from the avatar sprite but if the sprite is a static sprite, the generator chooses any random free location.
 
