@@ -1,4 +1,4 @@
-The GVG framework have multiple of classes that checks for certain constraints in the generated levels. These constraints are helpful in detecting the likelihood that the generated level is well designed. These constraints might be used in the final competition to reject level generators that fail these constraints. This will only be applied if we have too much level generators to judge in the time of the competition.
+The GVG framework have multiple of classes that checks for certain constraints in the generated levels. These constraints are helpful in detecting the likelihood that the generated level is well designed. These constraints might be used to disqualify some of submitted level generators if the competition attracts more entries than can be judged manually.
 
 The following table shows all different constraints that can be used in the framework:
 
