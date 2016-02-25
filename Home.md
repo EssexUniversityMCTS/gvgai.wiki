@@ -20,6 +20,7 @@
         - [Retrieve different game sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-different-game-sprites)
         - [Generate a test level and forward model](https://github.com/EssexUniversityMCTS/gvgai/wiki/Generate-a-test-level-and-forward-model)
         - [Retrieve game features and interactions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Retrieve-game-features-and-interactions)
+    - [Constraints](https://github.com/EssexUniversityMCTS/gvgai/wiki/Constraints)
     - [Game Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Analyzer-Class)
         - [Get sprite categories](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-sprite-categories)
         - [Get game and sprite features](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-game-and-sprite-features)
