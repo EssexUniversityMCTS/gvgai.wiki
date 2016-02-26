@@ -1,4 +1,4 @@
-## Table of Content:
+## Table of Contents:
 - [GVG Framework](https://github.com/EssexUniversityMCTS/gvgai/wiki/GVG-Framework)
     - [Code Structure](https://github.com/EssexUniversityMCTS/gvgai/wiki/Code-Structure)
     - [Creating Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)
