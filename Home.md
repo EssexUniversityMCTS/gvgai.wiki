@@ -11,6 +11,8 @@
         - [Sample Constructive Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Constructive-Level-Generator)
         - [Sample Genetic Algorithm Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Level-Generator)
     - [Running & Testing Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators)
+        - [Running Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators#running-sample-level-generators)
+        - [Running Custom Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators#running-custom-level-generators)
     - [Forward Model and State Observation](https://github.com/EssexUniversityMCTS/gvgai/wiki/Forward-Model-and-State-Observation)
         - [Advancing and copying the state](https://github.com/EssexUniversityMCTS/gvgai/wiki/Advancing-and-copying-the-state)
         - [Querying the state of the game](https://github.com/EssexUniversityMCTS/gvgai/wiki/Querying-the-state-of-the-game)
