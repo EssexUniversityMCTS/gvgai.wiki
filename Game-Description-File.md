@@ -16,6 +16,20 @@ The following is a general format for the Game Description file.
         LevelMapping
             ....
 
+The following is a general format for **two player games** for the Game Description file.
+
+    BasicGame no_players=2
+        SpriteSet
+            ....
+        InteractionSet
+            ....
+        TerminationSet
+            ....
+        LevelMapping
+            ....
+
+The first line **must** include the number of players (if not specified, the default value of 1 is used instead).
+
 ## Examples:
 The following examples will show different game description files for different games which will help to have an overview about writing these files.  
 
@@ -36,7 +50,7 @@ The following examples will show different game description files for different 
         LevelMapping
             0 > hole
             1 > box
-            a > avatar
+            A > avatar
             w > wall
 
 The above example is a simplified version of Sokoban game. The avatar tries to destroy all boxes by moving them over a hole.  
@@ -62,7 +76,7 @@ The above example is a simplified version of Sokoban game. The avatar tries to d
             avatar water > killSprite
             exit avatar > killSprite
         LevelMapping
-            a > avatar
+            A > avatar
             w > wall
             x > water
             b > box
