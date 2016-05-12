@@ -78,6 +78,15 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 - **prob:** The probability at each update the sprite is spawned.
 - **spawnorientation:** The direction set to the spawned sprite (Default is NONE which means the spawned object will take same orientation of the parent).  
 
+### BomberRandomMissile:
+**Description:** It is special kind of Bomber which spawns one object at random out of a set of possible spawn types.  
+**Properties:**  
+- **stypeMissile:** The sprite names of the spawn types, separated by a comma (e.g. stypeMissile=red,green,yellow).  
+- **updateItype(int itype, int newtype):** Method to update one of the spawn types (itype) with a new type (newtype).
+- **total:** The maximum number of sprite it can produce then kill itself (Default is 0 which means infinite)  
+- **prob:** The probability at each update that a sprite is spawned.
+- **spawnorientation:** The direction set to the spawned sprite (Default is NONE which means the spawned object will take same orientation of the parent). 
+
 ### Spreader:
 **Description:** It is a special sprite where it spawns a specific sprite in the four surrounding directions based on a certain probability.  
 **Properties:**  
