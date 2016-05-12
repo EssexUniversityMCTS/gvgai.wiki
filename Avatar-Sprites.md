@@ -12,7 +12,7 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 ### MissileAvatar:
 **Description:** A special avatar which doesn't respond to any player input but it moves in a fixed certain direction.  
 ### OrientedAvatar:
-**Description:** This avatar allows movement in all four direction but with orientation. For example: If player presses up and the player is facing down, the avatar will change its facing direction without moving.  
+**Description:** This avatar allows movement in all four direction but with orientation. For example: If player presses up and the player is facing down, the avatar will change its facing direction without moving. (e.g. Tron, 2 player game)  
 ### ShootAvatar:
 **Description:** A special type of OrientedAvatar that respond to Space key by spawning a new sprite.   
 **Properties:**
