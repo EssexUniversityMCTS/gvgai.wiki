@@ -10,6 +10,7 @@
 | boolean isPortal | tells you if that sprite is a Portal sprite. |
 | boolean isResource | tells you if that sprite is Resource sprite. |
 | boolean isStatic | tells you if that sprite is Static sprite (not movable). |
+| boolean disabled | tells you if that sprite is disabled (avatars get disabled when they die). |
 
 You can't have more than one **true** boolean variable but all of them can be **false**. Having all of them as false means its a **Movable** sprite but not NPC.
 
@@ -20,12 +21,12 @@ You can't have more than one **true** boolean variable but all of them can be **
 | String type | The type of the termination condition which any of the three termination conditions described [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Termination-Conditions). |
 | ArrayList\<String> sprites | Array of all sprites that are used in the termination condition checking. |
 | int limit | An integer number used in the comparison of the termination condition. |
-| boolean win | Check if this condition is a winning or losing condition. |
+| String win | Check if this condition is a winning or losing condition. In multi player games, win states for all players must be specified, separated by a comma (e.g. win=True,False means that the first player wins, the second loses). |
 
 **InteractionData** class holds information about the consequences of the collision between two game sprites. The following table describes all the data provided through the class:
 
 | InteractionData class | Description |
 | --- | --- |
 | String type | The type of the action happened to the first sprite due to the collision. The list of different actions can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Interactions). |
-| int scoreChange | The change in score due to this interaction. zero means it doesn't affect score. |
+| String scoreChange | The change in score due to this interaction. Zero means it doesn't affect score. In multi player games, score changes for all players must be specified, separated by a comma (e.g. scoreChange=3,-10 means that the first player gets +3 points, while the other loses 10). |
 | ArrayList\<String> sprites | List of sprite names that are used in the current action type (for example _spawnIfHasMore_ spawns a certain sprite if the avatar has more than or equal to a certain amount of resource). |
