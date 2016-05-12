@@ -8,11 +8,11 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 ### OngoingAvatar:
 **Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless new action happens (e.g. PacMan).  
 ### OngoingTurningAvatar:
-**Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless a new movement action perpendicular to the current direction is used.  
+**Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless a new movement action perpendicular to the current direction is used. (e.g. Tron, 2 player game)  
 ### MissileAvatar:
 **Description:** A special avatar which doesn't respond to any player input but it moves in a fixed certain direction.  
 ### OrientedAvatar:
-**Description:** This avatar allows movement in all four direction but with orientation. For example: If player presses up and the player is facing down, the avatar will change its facing direction without moving. (e.g. Tron, 2 player game)  
+**Description:** This avatar allows movement in all four direction but with orientation. For example: If player presses up and the player is facing down, the avatar will change its facing direction without moving. 
 ### ShootAvatar:
 **Description:** A special type of OrientedAvatar that respond to Space key by spawning a new sprite.   
 **Properties:**
