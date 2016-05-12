@@ -57,3 +57,20 @@ You made it! The project GVG-AI is imported to your eclipse IDE!
     * Repeat the "Run Controller Test Runner", this time you only have to click Run->Run or the Green button with the right arrow in the toolbar above. It should run fine now.
 
 Congratulations! Your setup is working!
+
+### Using Ant
+
+ * Download latest version of Ant from http://ant.apache.org/bindownload.cgi.
+ * Install and set Ant up (there are detailed instructions here, depending on your OS: http://ant.apache.org/manual/index.html). In short:
+    * Uncompress the ant package to a folder (i.e: in Win: C:\ant, or $~/ant/ in Unix)
+    * Set the environment variables:
+        * ANT_HOME: C:\ant\ or ~/ant/
+        * Add to the PATH variable: C:\ant\bin or ~/ant/bin/
+        * JAVA_HOME: To your JDK directory (something like C:\Program Files (x86)\Java\jdk1.7.0_30, or /usr/lib/jvm/jdk1.7.0/bin/java)
+ * A build.xml file is included in the distribution. In the directory that contains the build.xml file, type in a shell/command prompt:
+    * ant clean: Deletes the compiled files.
+    * ant compile or just ant: compiles the framework and sample controllers.
+    * ant run: Executes the Test class.
+    * ant: Cleans, compiles and creates a jar distribution file.
+
+
