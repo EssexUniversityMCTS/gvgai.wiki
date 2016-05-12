@@ -8,11 +8,13 @@ The `LevelMapping` section is written in the following format:
 
 where `symbol_1` and `symbol_2` can be any single character while `sprite_1`, `sprite_2`, and `sprite_3` must be sprite names defined in the `SpriteSet` section. The number of sprites on the right hand side can be any amount of numbers.
 
+Avatar types must be represented by an uppercase letter. All other non-avatar objects **must not** use uppercase letters.
+
 ## Examples:
 Here is a `LevelMapping` section from a game called WaterGame.
 
     LevelMapping
-        a > avatar
+        A > avatar
         w > wall
         x > water
         b > box
@@ -21,7 +23,7 @@ Here is a `LevelMapping` section from a game called WaterGame.
 The following is from another game called Defem where multiple sprites have a single representing symbol.
 
     LevelMapping
-        a > avatar cannon
+        A > avatar cannon
         r > spawnRandom cannon
         c > spawnChase cannon
         . > cannon
