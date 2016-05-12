@@ -18,4 +18,4 @@ The following pages show different sample controllers that can help you get star
  - [Sample Random Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller-(2-Player))
  - [Sample One Step Look-Ahead Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller-(2-Player))
  - [Sample Genetic Algorithm Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller-(2-Player))
- - Sample MCTS Controller (2 Player)
+ - [Sample MCTS Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller-(2-Player))
