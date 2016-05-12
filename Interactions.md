@@ -8,6 +8,10 @@ where `sprite_1` and `sprite_2` are two sprite objects defined in the sprite sec
     enemy bullet > killSprite scoreChange=1
 
 This line says when an enemy collides with a bullet then kill the enemy and change the score by 1.    
+
+In **multi player games**, the score change must be specified for each player, for example, in a 2 player game, meaning first player gets 5 points, while the second's score remains unchanged:
+
+    enemy bullet > killSprite scoreChange=5,0
   
 One last thing, the current VGDL Engine applies the interaction rules once per time tick. The following list contains all the supported interactions in the current GVG-AI Framework.
 
@@ -44,6 +48,11 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 
 ***
 
+### spawnBehind:
+**Description:** Create a new sprite behind the second sprite in the interaction.
+**Properties:**  
+- **stype:** the spawned sprite name.    
+
 ### spawnIfHasMore:
 **Description:** Create a new sprite if the first object has a resource value larger than or equal to a certain limit.  
 **Properties:**  
@@ -65,6 +74,15 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Description:** change the first sprite into `stype`.  
 **Properties:**  
 - **stype:** the target sprite name to be transformed to.  
+
+### updateSpawnType:
+**Description:** updates the spawn type of a SpawnPoint, to replace the second sprite in the interaction.  
+**Properties:**  
+- **stype:** the new spawn type.  
+- **spawnPoint:** the SpawnPoint which should receive the update.
+
+### removeScore:
+**Description:** resets the score of the avatar to 0, if the first sprite in the interaction is an avatar. 
 
 ***
 
@@ -128,5 +146,9 @@ When an `avatar` sprite collides with a `log` sprite, both sprites will move in 
 When an `enemy` sprite collides with a `wall` sprite, the `enemy` sprite will reverse its orientation.  
 
     weapon avatar   > collectResource scoreChange=2
+
+When avatar B collides with a 'blue' type, update the spawn type 'blue' to 'blueB' in all SpawnPoints of type blockSpawn.
+
+    avatarB blue > updateSpawnType stype=blueB spawnPoint=blockSpawn
 
 When a `weapon` sprite (`weapon` is a defined as [Resource](https://github.com/EssexUniversityMCTS/gvgai/wiki/Other-Sprites#resource) in the [SpriteSet](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)) collides with an `avatar` sprite, the `weapon` sprite will be destroyed and the `avatar` resource will be updated based on the `weapon` defined parameters.
