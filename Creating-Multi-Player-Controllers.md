@@ -16,6 +16,6 @@ Be aware that not all games will allow the agent to execute all actions of the t
 
 The following pages show different sample controllers that can help you get started with your controller:
  - [Sample Random Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller-(2-Player))
- - Sample One Step Look-Ahead Controller (2 Player)
+ - [Sample One Step Look-Ahead Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller-(2-Player))
  - Sample Genetic Algorithm Controller (2 Player)
  - Sample MCTS Controller (2 Player)
