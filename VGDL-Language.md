@@ -35,4 +35,46 @@ Here is the first Level Description File:
     w          ww
     wwwwwwwwwwwww
 
+Here is the **two player Sokoban** Game Description File:
+
+    BasicGame key_handler=Pulse square_size=50 no_players=2
+        SpriteSet
+            hole   > Immovable color=DARKBLUE img=hole
+            ground > Immovable img=water hidden=True
+            avatar > MovingAvatar
+                avatar1 > img=avatar
+                avatar2 > img=alien
+            bbox    > Passive 
+                box > img=box
+                boxin > img=city
+    			
+        LevelMapping
+            0 > hole
+            1 > box ground
+            . > ground
+            A > avatar1 ground
+            B > avatar2 ground
+		
+        InteractionSet
+            avatar wall avatar > stepBack
+            bbox avatar  > bounceForward
+            bbox wall bbox   > undoAll
+            box hole    > transformTo stype=boxin scoreChange=1,1
+            boxin ground > transformTo stype=box scoreChange=-1,-1
+		
+        TerminationSet
+            SpriteCounter stype=box    limit=0 win=True,True
+
+Here is its first Level Description File:
+
+    wwwww....
+    wA..w....
+    w.11w.www
+    w.1.w.w0w
+    www.www0w
+    .ww....0w
+    .w.B.w..w
+    .w...wwww
+    .wwwww...
+
 The following sections describe each file in details.
