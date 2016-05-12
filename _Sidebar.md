@@ -6,6 +6,7 @@
         - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
         - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
         - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
+    - [Creating Multi Player Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Multi-Player-Controllers)
     - [Creating Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Level-Generators)
         - [Sample Random Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Level-Generator)
         - [Sample Constructive Level Generator](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Constructive-Level-Generator)
