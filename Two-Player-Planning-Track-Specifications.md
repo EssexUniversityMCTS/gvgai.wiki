@@ -1,6 +1,6 @@
 These are constraints for the two player planning track:
  - The constructor of all agents must return before 1 second has passed after is called; if one fails to do so, it will be disqualified from the level played. If the game requires at least two agents to be active, the level ends.
- - The controllers have 40 milliseconds each to return an action when their act function is called. The actions received from the controllers in one game tick are executed in a random order, so that the first player will not have an unfair advantage.
+ - The controllers have 40 milliseconds each to return an action when their act function is called. The actions received from the controllers in one game tick are executed in the order of the players (first player 1, then player 2). This is due to VGDL limitations and is made up for by playing each match twice, reversing the order of the players in the second one.
  - Should an agent return the action after the time runs out, the following two situations may occur:
      - If the call took between 40 and 50ms, the action applied will be ACTIONS.ACTION_NIL.
      - If the call took more than 50ms, the controller will be disqualified from that game. The consequence of this is losing the game, and getting a score of -1000 points.
