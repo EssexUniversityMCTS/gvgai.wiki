@@ -75,14 +75,52 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Properties:**  
 - **stype:** the target sprite name to be transformed to.  
 
+### transformToRandomChild:
+**Description:** variation of the transformTo effect which changes the first sprite into a random child of `stype`.  
+**Properties:**  
+- **stype:** the target sprite parent name.  
+
 ### updateSpawnType:
 **Description:** updates the spawn type of a SpawnPoint, to replace the second sprite in the interaction.  
 **Properties:**  
 - **stype:** the new spawn type.  
 - **spawnPoint:** the SpawnPoint which should receive the update.
 
+***
+
 ### removeScore:
-**Description:** resets the score of the avatar to 0, if the first sprite in the interaction is an avatar. 
+**Description:** resets the score of the avatar to 0, if the first sprite in the interaction is an avatar. If an 'stype' is supplied, it resets that sprites score to 0, if it is an avatar.
+- **stype:** the avatar whose score should be reset.  
+
+### addHealthPoints:
+**Description:** adds health points to the first sprite in the interaction. If the value supplied added to the current number of health points would exceed the maximum number of health points, this interaction is ignored.
+- **value:** how many health points should be added.  
+
+### addHealthPointsToMax:
+**Description:** adds health points to the first sprite in the interaction. If the value supplied added to the current number of health points would exceed the maximum number of health points, the new number of health points is set to the maximum allowed.
+- **value:** how many health points should be added.  
+
+### subtractHealthPoints:
+**Description:** subtracts health points from the first sprite in the interaction. If an 'stype' is supplied, the health points are subtracted from that sprite instead. 
+- **value:** how many health points should be subtracted.  
+- **stype:** sprite from which health points should be subtracted. Default is 'null'.
+
+***
+
+### increaseSpeedToAll:
+**Description:** increase speed to all sprites of type 'stype' by the value specified.  
+- **value:** how much the speed should be increased.  
+- **stype:** sprite type whose speed should be increased.
+
+### decreaseSpeedToAll:
+**Description:** decrease speed to all sprites of type 'stype' by the value specified.  
+- **value:** how much the speed should be decreased.  
+- **stype:** sprite type whose speed should be decreased.
+
+### setSpeedForAll:
+**Description:** set the speed of all sprites of type 'stype' to the value specified.  
+- **value:** new speed of the sprites.  
+- **stype:** sprite type whose speed should be adjusted.
 
 ***
 
