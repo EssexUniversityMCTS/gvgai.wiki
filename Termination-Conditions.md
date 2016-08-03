@@ -1,4 +1,4 @@
-This page shows the current supported termination conditions by the VGDL engine. The VGDL engine terminates the running game when any of the conditions is satisfied. The game is terminated with either a Win or Lose state.  
+This page shows the current supported termination conditions by the VGDL engine. The VGDL engine terminates the running game when any of the conditions is satisfied. The game is terminated with either a Win or Lose state. All terminations may specify whether (in 2+ player games), the win state at the end of the game should be determined by the score (using the count_score=True parameter). 
 
 Termination conditions are written in TerminationSet in the game description file. The list of conditions must be in the following format:  
 
@@ -22,25 +22,37 @@ Level is terminated if the number of a certain sprite is less than or equal to a
 - **stype:** The sprite name for the condition. It takes `string` values that correspond to a defined sprite (No default value).
 - **limit:** The compared number. It takes `integer` values (Default value is `0`).
 
+### SpriteCounterMore:
+**Description:**  
+Level is terminated if the number of a certain sprite is more than or equal to a certain value.  
+
+**Properties:**  
+- **stype:** The sprite name for the condition. It takes `string` values that correspond to a defined sprite (No default value).
+- **limit:** The compared number. It takes `integer` values (Default value is `0`).
+
 ### MultiSpriteCounter:
 **Description:**  
-Level is terminated if the summation of two different sprites is equal to a certain value.  
+Level is terminated if the summation of three different sprites is equal to a certain value.  
 
 **Properties:**  
 - **stype1:** The first sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
 - **stype2:** The second sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **stype3:** The third sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **limit:** The compared number. It takes `integer` values (Default value is `0`).
+
+### StopCounter:
+**Description:**  
+Level is **NOT** terminated if the summation of three different sprites is equal to a certain value (prevents any other terminations from triggering).  
+
+**Properties:**  
+- **stype1:** The first sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **stype2:** The second sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
+- **stype3:** The third sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
 - **limit:** The compared number. It takes `integer` values (Default value is `0`).
 
 ###TimeOut:
 **Description**  
 Level is terminated if the game time is larger than or equal to a certain value.  
-
-**Properties:**
-- **limit:** the amount of time which the level terminates afterwards. It takes `integer` values (Default value is `0`).
-
-###TimeoutScoreCount (Multi Player):
-**Description**  
-Level is terminated if the game time is larger than or equal to a certain value. The win is awarded to the player with most points, the other players lose. 
 
 **Properties:**
 - **limit:** the amount of time which the level terminates afterwards. It takes `integer` values (Default value is `0`).
@@ -55,5 +67,5 @@ This termination condition states: the player will lose the level, if the number
     Timeout limit=1500 win=True
 This termination condition states: the player will win the level, if he can survive for 1500 time ticks.
 
-    TimeoutScoreCount limit=1500
+    Timeout limit=1500 count_score=True
 This termination condition states: the player with most points will win the level, if they can survive for 1500 time ticks.
