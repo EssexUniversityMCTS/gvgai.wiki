@@ -5,6 +5,8 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 **Description:** This avatar supports player movement in four directions. This avatar moves directly without changing its orientation.  
 ### HorizontalAvatar:
 **Description:** A special type of the MovingAvatar where it can only moves in the horizontal axis.  
+### VerticalAvatar:
+**Description:** A special type of the MovingAvatar where it can only moves in the vertical axis.  
 ### OngoingAvatar:
 **Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless new action happens (e.g. PacMan).  
 ### OngoingTurningAvatar:
