@@ -139,7 +139,10 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Description:** Reverse the first sprite orientation to the opposite direction.  
 
 ### attractGaze:
-**Description:** Change the first sprite orientation to be equal to the second sprite orientation.  
+**Description:** Change the first sprite orientation to be equal to the second sprite orientation. 
+
+### align:
+**Description:** Change the first sprite's position and orientation to that of the second one.  
 
 ***
 
