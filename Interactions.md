@@ -75,6 +75,14 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Properties:**  
 - **stype:** the target sprite name to be transformed to.  
 
+### transformIfCounts:
+**Description:** change the first sprite into `stype` if there is a determined amount of sprites of stypeCount in the game.  
+**Properties:**  
+- **stype:** the target sprite name to be transformed to.  
+- **stypeCount:** the reference sprite to check the count.
+- **geq:** Condition "Greater or equal than" to check the amount of sprites of the reference type stypeCount. Default value is 0.
+- **leq:** Condition "Less or equal than" to check the amount of sprites of the reference type stypeCount. Default value is Game.MAX_SPRITES.
+
 ### transformToRandomChild:
 **Description:** variation of the transformTo effect which changes the first sprite into a random child of `stype`.  
 **Properties:**  
