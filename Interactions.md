@@ -74,6 +74,7 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 **Description:** change the first sprite into `stype`.  
 **Properties:**  
 - **stype:** the target sprite name to be transformed to.  
+- **forceOrientation:** forces an orientation copy from the initial sprite. Default is false.
 
 ### transformIfCounts:
 **Description:** change the first sprite into `stype` if there is a determined amount of sprites of stypeCount in the game.  
