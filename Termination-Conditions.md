@@ -34,6 +34,11 @@ Level is terminated if the number of a certain sprite is more than or equal to a
 **Description:**  
 Level is terminated if the summation of three different sprites is equal to a certain value.  
 
+
+### MultiSpriteCounterSubTypes:
+**Description:**  
+Level is terminated if the number of sprites of a certain type is equal to a certain value AND the number of different subtypes of the main type is equal to another value.
+
 **Properties:**  
 - **stype1:** The first sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
 - **stype2:** The second sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
