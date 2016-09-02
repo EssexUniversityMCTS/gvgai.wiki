@@ -11,6 +11,8 @@ Avatar is a special kind of Sprite. Avatar responds to the player input (Player 
 **Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless new action happens (e.g. PacMan).  
 ### OngoingTurningAvatar:
 **Description:** A special type of the MovingAvatar where it continuously moves in a certain direction unless a new movement action perpendicular to the current direction is used. (e.g. Tron, 2 player game)  
+### OngoingShootAvatar:
+**Description:** A special type of the OngoingAvatar where the player can also shoot.   
 ### MissileAvatar:
 **Description:** A special avatar which doesn't respond to any player input but it moves in a fixed certain direction.  
 ### OrientedAvatar:
