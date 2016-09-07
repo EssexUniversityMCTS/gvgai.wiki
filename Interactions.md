@@ -19,6 +19,11 @@ One last thing, the current VGDL Engine applies the interaction rules once per t
 ### killSprite:
 **Description:** Kill the first sprite.  
 
+### killAll:
+**Description:** Kills all sprites of a given type.  
+**Properties:**  
+- **stype:** type of the sprite to kill. All sprites present in the game at this moment of this type are killed.
+
 ### killIfHasMore:
 **Description:** Kill the first sprite if it has a resource value larger than or equal to a certain limit.  
 **Properties:**  
