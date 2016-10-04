@@ -47,11 +47,12 @@ public class WinScoreHeuristic extends StateHeuristic {
     public double evaluateState(StateObservation stateObs) {
         boolean gameOver = stateObs.isGameOver();       //true if the game has finished.
         Types.WINNER win = stateObs.getGameWinner();    //player loses, wins, or no winner yet.
+        double score = stateObs.getGameScore();
 
-        if(gameOver && win == Types.WINNER.PLAYER_WINS)       return 10000000.0;  //We won, this is good.
-        if(gameOver && win == Types.WINNER.PLAYER_LOSES)      return -10000000.0; //We lost, this is bad.
+        if(gameOver && win == Types.WINNER.PLAYER_WINS)       return score + 10000000.0;  //We won, this is good.
+        if(gameOver && win == Types.WINNER.PLAYER_LOSES)      return score - 10000000.0; //We lost, this is bad.
 
-        return stateObs.getGameScore(); //Neither won or lost, let's get the score and use it as fitness. 
+        return score; //Neither won or lost, let's get the score and use it as fitness. 
     }
 }
 ```
