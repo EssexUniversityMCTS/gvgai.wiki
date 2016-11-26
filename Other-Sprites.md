@@ -87,6 +87,8 @@ This page list all the remaining types of Sprite types. Sprites can be divided i
 - **prob:** The probability at each update that a sprite is spawned.
 - **spawnorientation:** The direction set to the spawned sprite (Default is NONE which means the spawned object will take same orientation of the parent). 
 
+***
+
 ### Spreader:
 **Description:** It is a special sprite where it spawns a specific sprite in the four surrounding directions based on a certain probability.  
 **Properties:**  
