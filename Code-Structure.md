@@ -1,24 +1,24 @@
 The GVGAI code is organized in Java packages. At the root, these packages are:
 
- - core: Main code for the GVGAI engine, including aspects like game creation, vgdl and competition settings. It is subdivided into other packages:
-     - competition: Contains some parameters for runs in the competition.
-     - content: Contains classes involved in creating sprites (entities) for the games.
-     - game: Classes for the game being played, game description class, forward model and observations of the current state.
-     - generator: Contains the class that all the generators must inherit from AbstractLevelGenerator.java.
-     - player: Contains the classes that all agents must inherit from, AbstractPlayer.java (single player agents) and AbstractMultiPlayer.java (multi player agents).
-     - termination: Classes for game termination conditions, according to VGDL game definitions.
-     - vgdl: Contains classes for parsing VGDL games, such as VGDLParser.java, VGDLFactory.java and VGDLRegistry.java. It also contains the base class of all existing sprites (VGDLSprite.java) and the class in charge of the graphics (VGDLViewer.java).
- - ontology: Ontology for VGDL, which defines all possible types of sprites, effects and physics that can be used.
- - tools: Extra classes needed for running the engine and competition.
- - tracks: Code for all competition tracks. Each subpackage includes the Main files to run controllers and generators.
+ - _core_: Main code for the GVGAI engine, including aspects like game creation, vgdl and competition settings. It is subdivided into other packages:
+     - _competition_: Contains some parameters for runs in the competition.
+     - _content_: Contains classes involved in creating sprites (entities) for the games.
+     - _game_: Classes for the game being played, game description class, forward model and observations of the current state.
+     - _generator_: Contains the class that all the generators must inherit from AbstractLevelGenerator.java.
+     - _player_: Contains the classes that all agents must inherit from, AbstractPlayer.java (single player agents) and AbstractMultiPlayer.java (multi player agents).
+     - _termination_: Classes for game termination conditions, according to VGDL game definitions.
+     - _vgdl_: Contains classes for parsing VGDL games, such as VGDLParser.java, VGDLFactory.java and VGDLRegistry.java. It also contains the base class of all existing sprites (VGDLSprite.java) and the class in charge of the graphics (VGDLViewer.java).
+ - _ontology_: Ontology for VGDL, which defines all possible types of sprites, effects and physics that can be used.
+ - _tools_: Extra classes needed for running the engine and competition.
+ - _tracks_: Code for all competition tracks. Each subpackage includes the Main files to run controllers and generators.
 
-The code provided to create controllers and generators is divided into Java packages. There is a package for each competition track, under the package "tracks":
+The code provided to create controllers and generators is divided into Java packages. There is a package for each competition track, under the package _tracks_:
 
- - gameDesign. This package contains some experimental code for game parameterization.
- - levelGeneration. It contains the main Java file for level generation (TestLevelGeneration.java) and some sample generators [Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Level-Generators) distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
- - multiPlayer. It contains a main entry Java file (TestMultiPlayer.java) and sample controllers ([Sample Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Multi-Player-Controllers)).
- - ruleGeneration.
- - singlePlayer. It contains a main entry Java file (Test.java) and sample controllers ([Sample Controllers] (https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)).
+ - _gameDesign_: This package contains some experimental code for game parameterization.
+ - _levelGeneration_: It contains the main Java file for level generation (TestLevelGeneration.java) and some sample generators [Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Level-Generators) distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
+ - _multiPlayer_: It contains a main entry Java file (TestMultiPlayer.java) and sample controllers ([Sample Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Multi-Player-Controllers)).
+ - _ruleGeneration_:
+ - _singlePlayer_: It contains a main entry Java file (Test.java) and sample controllers ([Sample Controllers] (https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)).
 
 
 Java files with Main() entry points:
