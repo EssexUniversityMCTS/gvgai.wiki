@@ -17,7 +17,7 @@ The code provided to create controllers and generators is divided into Java pack
  - _gameDesign_: This package contains some experimental code for game parameterization.
  - _levelGeneration_: It contains the main Java file for level generation (TestLevelGeneration.java) and some sample generators [Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Level-Generators) distributed with the starter kit. Each package contains one level generator, and the main file that contains its implementation is called LevelGenerator.java. This package also contains package for different constraints checking.
  - _multiPlayer_: It contains a main entry Java file (TestMultiPlayer.java) and sample controllers ([Sample Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Multi-Player-Controllers)).
- - _ruleGeneration_:
+ - _ruleGeneration_: It contains the main Java file for rule generation (TestRuleGeneration.java), along with some sample Rule Generators.
  - _singlePlayer_: It contains a main entry Java file (Test.java) and sample controllers ([Sample Controllers] (https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)).
 
 
