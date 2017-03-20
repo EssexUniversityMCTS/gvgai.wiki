@@ -4,7 +4,7 @@
     - [Creating Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers)
         - [Sample Random Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller)
         - [Sample One Step Look-Ahead Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-One-Step-Look-Ahead-Controller)
-        - [Sample Genetic Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Genetic-Algorithm-Controller)
+        - [Sample Rolling Horizon Evolutionary Algorithm Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Rolling-Horizon-Evolutionary-Controller)
         - [Sample MCTS Controller](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-MCTS-Controller)
     - [Creating Multi Player Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Multi-Player-Controllers)
         - [Sample Random Controller (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sample-Random-Controller-(2-Player))
