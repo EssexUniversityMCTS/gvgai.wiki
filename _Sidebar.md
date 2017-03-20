@@ -20,6 +20,7 @@
     - [Running & Testing Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators)
         - [Running Sample Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators#running-sample-level-generators)
         - [Running Custom Level Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Level-Generators#running-custom-level-generators)
+        - [Running & Testing Rule Generators](https://github.com/EssexUniversityMCTS/gvgai/wiki/Running-&-Testing-Rule-Generators)
     - [Forward Model and State Observation](https://github.com/EssexUniversityMCTS/gvgai/wiki/Forward-Model-and-State-Observation)
         - [Advancing and copying the state](https://github.com/EssexUniversityMCTS/gvgai/wiki/Advancing-and-copying-the-state)
         - [Advancing and copying the state (2 Player)](https://github.com/EssexUniversityMCTS/gvgai/wiki/Advancing-and-copying-the-state-(2-Player))
