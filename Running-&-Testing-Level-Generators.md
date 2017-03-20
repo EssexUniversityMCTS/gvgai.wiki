@@ -1,10 +1,8 @@
-# Running & Testing Level Generators
-
 The instructions here describe the steps needed to run and test level generators that you have created.
 
-## Running Sample Level Generators
+# Running Sample Level Generators
 
-### Disabling Other Runners
+## Disabling Other Runners
 
 In the file `src/Test.java`, comment out any code blocks related to running instances of the game. At the very least, you should be commenting out the following line:
 
@@ -13,7 +11,7 @@ In the file `src/Test.java`, comment out any code blocks related to running inst
 // ArcadeMachine.playOneGame(game, level1, recordActionsFile, seed); // Make sure this line is commented out.
 ```
 
-### Enabling The Level Generator Runner
+## Enabling The Level Generator Runner
 
 In the same file `src/Test.java`, locate the following code block and make sure it is uncommented (i.e., the code will be run.)
 
@@ -24,7 +22,7 @@ if(ArcadeMachine.generateOneLevel(game, geneticGenerator, recordLevelFile)){
 }
 ```
 
-#### Switching the sample level generator
+### Switching the sample level generator
 Replace the variable `geneticGenerator` with any of the following:
 
  + `randomLevelGenerator` 
