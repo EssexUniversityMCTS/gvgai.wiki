@@ -45,6 +45,8 @@
         - [Get sprite categories](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-sprite-categories)
         - [Get game and sprite features](https://github.com/EssexUniversityMCTS/gvgai/wiki/Get-game-and-sprite-features)
     - [Level Analyzer Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Analyzer-Class)
+        - [Numerical Information Functions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Analyzer-Class#numerical-information)
+        - [Sprite Information Functions](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Analyzer-Class#sprite-information)
     - [Sprite Level Description Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite-Level-Description-Class)
     - [Sprite, Termination, and Interaction Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite,-Termination,-and-Interaction-Data-Class)
          - [Sprite Data Class](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprite,-Termination,-and-Interaction-Data-Class#sprite-data-class)
