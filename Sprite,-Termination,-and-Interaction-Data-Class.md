@@ -15,6 +15,7 @@
 
 You can't have more than one **true** boolean variable but all of them can be **false**. Having all of them as false means its a **Movable** sprite but not NPC.
 
+## Termination Data Class
 **TerminationData** class holds information about how the game should terminate. The following table describes the data holds inside the class:
 
 | TerminationData class | Description |
@@ -24,6 +25,7 @@ You can't have more than one **true** boolean variable but all of them can be **
 | int limit | An integer number used in the comparison of the termination condition. |
 | String win | Check if this condition is a winning or losing condition. In multi player games, win states for all players must be specified, separated by a comma (e.g. win=True,False means that the first player wins, the second loses). |
 
+## Interaction Data Class
 **InteractionData** class holds information about the consequences of the collision between two game sprites. The following table describes all the data provided through the class:
 
 | InteractionData class | Description |
