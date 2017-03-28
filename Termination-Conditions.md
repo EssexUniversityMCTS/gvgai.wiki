@@ -55,7 +55,7 @@ Level is **NOT** terminated if the summation of three different sprites is equal
 - **stype3:** The third sprite name for the condition. It takes `string` values that correspond to a defined sprite (Default value is `null`).
 - **limit:** The compared number. It takes `integer` values (Default value is `0`).
 
-###TimeOut:
+### TimeOut:
 **Description**  
 Level is terminated if the game time is larger than or equal to a certain value.  
 
