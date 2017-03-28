@@ -1,3 +1,4 @@
+## Sprite Data Class
 **SpriteData** class holds information about the in game sprites. The following table contains all the different data that can be accessed:
 
 | SpriteData Class | Description |
