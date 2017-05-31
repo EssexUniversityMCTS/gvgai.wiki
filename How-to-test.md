@@ -1,4 +1,4 @@
-## Main steps for testing a controller.
+# Main steps for testing a controller.
 
 ### Step 1: Import the projects
 * Launch the IDE, open the project `gvgai`.
@@ -17,7 +17,7 @@ Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will comp
 ### Step 4b: Executing from the Client (Work in progress).
 
 
-## Possible issues and actions
+# Possible issues and actions
 ### If gson not found
 Please open *Project structure/Libraries*, add the `gvgai/lib/gson-2.8.0.jar`. 
 ### FileNotFound exception for logd/ClientLog.txt
