@@ -1,4 +1,4 @@
-This page details the methods to be implemented in Agent.
+This page details the methods to be implemented in the controller.
 A sample random agent is given in the framework.
 ### Constructor of the agent class
     public Agent(SerializableStateObservation sso, ElapsedCpuTimer elapsedTimer){...}
