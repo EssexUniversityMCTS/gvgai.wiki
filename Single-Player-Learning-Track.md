@@ -1,18 +1,6 @@
 # Instructions for GVGAI Single-Player Learning track
 **Thanks for using the GVGAI Single-Player Learning framework. All suggestions are welcome.** 
 
-Contact: Jialin Liu, University of Essex, UK
-
-Email: *jialin.liu@essex.ac.uk* or *jialin.liu.cn@gmail.com*
-
-# Useful links
-[GVGAI competition](http://www.gvgai.net/)
-
-[GVGAI framework](https://github.com/EssexUniversityMCTS/gvgai)
-
-[GVGAI wiki](https://github.com/EssexUniversityMCTS/gvgai/wiki) (planning tracks and level generation track)
-
-## Overview
 The Single-Player Learning track is based on the GVGAI framework. Different from the planning tracks, no forward model is given to the agent, thus, no simulation of games is possible. The agent does still have access to the current game state (objects in the current game state), as in the planning tracks.
 
 ## Main steps
