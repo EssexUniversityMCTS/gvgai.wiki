@@ -5,7 +5,7 @@ Contact: Jialin Liu, University of Essex, UK
 
 Email: *jialin.liu@essex.ac.uk* or *jialin.liu.cn@gmail.com*
 
-## Useful links
+# Useful links
 [GVGAI competition](http://www.gvgai.net/)
 
 [GVGAI framework](https://github.com/EssexUniversityMCTS/gvgai)
