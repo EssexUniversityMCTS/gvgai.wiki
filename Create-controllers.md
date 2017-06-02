@@ -48,13 +48,13 @@ If you want to use your own agent, you can pass the name of agent as a parameter
 
 There are two ways of executing this code: from the server or from the client (either Python or Java). Note that whatever you choose, you only run one of them (it will automatically launch a process for the other one).
 
-#### 4.a) from the Server
+#### 4.a) From the Server
 Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will compile the client, build the communication and launch the program. The output of the server will be shown on the console, while the output of the client will be logged in the logs/ folder: output_client_redirect.txt for stdout, output_client_redirect_err.txt for stderr. 
 
-#### 4.b.1) from the Java Client 
+#### 4.b.1) From the Java Client 
 Run `TestLearningClient.java` in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
-#### 4.b.2) from the Python Client 
+#### 4.b.2) From the Python Client 
 We're working on this...
 
 
