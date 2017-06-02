@@ -64,4 +64,4 @@ Please open *Project structure/Libraries*, add the `gvgai/lib/gson-2.8.0.jar`.
 ### FileNotFound exception for logd/ClientLog.txt
 Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 ### Got a java.net.BindException: Address already in use (Bind failed)?
-Maybe another process is already running at that port. In Unix, check: lsof -i tcp:<port>
+Maybe another process is already running at that port. In Unix, check: lsof -i tcp:port
