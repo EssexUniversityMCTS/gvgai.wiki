@@ -54,7 +54,8 @@ Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will comp
 #### 4.b.1) from the Java Client 
 Run `TestLearningClient.java` in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
-#### 4.b.2) from the Python Client (We're working on this)...
+#### 4.b.2) from the Python Client 
+We're working on this...
 
 
 ## Possible issues and actions
