@@ -22,3 +22,10 @@ The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gv
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-JavaClient/src/agents`.
 * `gvgai/src/tracks/`: This package contains `LearningMachine.java`, necessary to run all games.§
 * `gvgai/src/tracks/SingleLearning`: This package contains `TestSingleLearning.java`, `ServerComm.java` and the necessary `runClient_nocompile.bat` and `runClient_nocompile.sh` scripts for compiling the client and building the communication.
+
+For more information, please check:
+
+[Create Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+[Testing your agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+
+
