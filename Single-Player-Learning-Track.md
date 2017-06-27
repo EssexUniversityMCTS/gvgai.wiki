@@ -26,6 +26,7 @@ During the testing phase, the package can be located in `gvgai/clients/GVGAI-Jav
 For more information, please check:
 
 [Create Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+
 [Testing your agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
 
 
