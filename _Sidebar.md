@@ -58,7 +58,7 @@
         - [Level Generation Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Level-Generation-Track-Specifications)
         - [Rule Generation Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Rule-Generation-Track-Specifications)
         - [Two Player Planning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Two-Player-Planning-Track-Specifications)
-        - [The Single Player Learning Track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track)
+        - [The Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track)
 - [VGDL Language](https://github.com/EssexUniversityMCTS/gvgai/wiki/VGDL-Language)
     - [Game Description File](https://github.com/EssexUniversityMCTS/gvgai/wiki/Game-Description-File)
         - [Sprites](https://github.com/EssexUniversityMCTS/gvgai/wiki/Sprites)
