@@ -2,11 +2,13 @@
 
 The Single-Player Learning track is based on the GVGAI framework. Different from the planning tracks, no forward model is given to the agent, thus, no simulation of games is possible. The agent does still have access to the current game state (objects in the current game state), as in the planning tracks.
 
+This track accept submission of agent coded in Java or Python.
+
 # Main steps
 For a given game, each agent will have **5 minutes** for training on levels 0,1,2 of the game, the levels 3 and 4 will be used for validation. The communication time is not included by Timer.
 ## Main steps during training
 1. **Training phase 1:** Playing once levels 0, 1 and 2 in a sequence: Firstly, the agent plays once levels 0,1,2 sequentially. At the end of each level, whether the game has terminated normally or the agent forces to terminate the game, the server will send the results of the (possibly unfinished) game to the agent.
-2. **Training phase 2:** (Repeat until time up) Level selection: After having finished step 1, the agent is free to select the next level to play (from levels 0, 1 and 2) by calling the method `int result()` (detailed later). If the selected level id $$$\not\in \\{0,1,2\\}$$$, then a random level id $$$\in \\{0,1,2\\}$$$ will be passed and a new game will start. This step is repeated until **5 minutes** has been used.
+2. **Training phase 2:** (Repeat until time up) Level selection: After having finished step 1, the agent is free to select the next level to play (from levels 0, 1 and 2) by calling the method `int result()` (detailed later). If the selected level id is not among 0, 1 and 2, then a random level id will be passed and a new game will start. This step is repeated until **5 minutes** has been used.
 
 In case that 5 minutes has been used up, the results and observation of the game will still be sent to the agent and the agent will have no more than **1 second** before the validation.
 
@@ -16,12 +18,15 @@ During the validation, the agent plays once levels 3 and 4 sequentially.
 *Remark: Playing each level once or several times is to be decided.*
 
 # Structure of framework
-The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gvgai) (master). There are two main projects to work on:
+The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gvgai) (master). 
+* `gvgai/src/tracks/`: This package contains `LearningMachine.java`, necessary to run all games.
+* `gvgai/src/tracks/SingleLearning`: This package contains `TestSingleLearning.java`, `ServerComm.java` and the necessary `runClient_nocompile.bat` and `runClient_nocompile.sh` scripts for compiling the client (Java or Python) and building the communication via socket.
 
-* `gvgai/clients/GVGAI-JavaClient`: It contains the all the necessary classes for client, including the communication and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Java class that inherits from `utils.AbstractPlayer.java`. This class must be named `Agent.java` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
+# Structure of the client
+* `gvgai/clients/GVGAI-JavaClient`: It contains the all the necessary classes for client, including the communication via socket and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Java class that inherits from `utils/AbstractPlayer.java`. This class must be named `Agent.java` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-JavaClient/src/agents`.
-* `gvgai/src/tracks/`: This package contains `LearningMachine.java`, necessary to run all games.§
-* `gvgai/src/tracks/SingleLearning`: This package contains `TestSingleLearning.java`, `ServerComm.java` and the necessary `runClient_nocompile.bat` and `runClient_nocompile.sh` scripts for compiling the client and building the communication.
+* `gvgai/clients/GVGAI-PythonClient`: It contains the all the necessary classes for client, including the communication via socket and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Python class that inherits from `utils/AbstractPlayer.py`. This class must be named `Agent.py` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
+During the testing phase, the package can be located in `gvgai/clients/GVGAI-PythonClient/src`.
 
 For more information, please check:
 
