@@ -31,3 +31,9 @@ During the step 2 of training, after terminating a game and receiving the result
 
 * `SerializableStateObservation sso`: the serialised observation of final game stat at termination.
 * `ElapsedCpuTimer elapsedTimer`: The global timer with maximal time 5 mins for the whole training. If there is no time left (`remainingTimeMillis()` ≤ 0), an extract timer with maximal time=1 second will be passed.
+
+You may also be interested in:
+
+[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track)
+
+[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
