@@ -4,6 +4,12 @@ The Single-Player Learning track is based on the GVGAI framework. Different from
 
 This track accept submission of agent coded in Java or Python.
 
+This page explains the main competition procedure. For more details about how to create and test an agent, please refer to the following pages:
+
+[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+
+[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+
 # Main steps
 For a given game, each agent will have **5 minutes** for training on levels 0,1,2 of the game, the levels 3 and 4 will be used for validation. The communication time is not included by Timer.
 ## Main steps during training
@@ -30,8 +36,8 @@ During the testing phase, the package can be located in `gvgai/clients/GVGAI-Pyt
 
 For more information, please check:
 
-[Create Controllers](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
 
-[Testing your agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+[Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
 
 
