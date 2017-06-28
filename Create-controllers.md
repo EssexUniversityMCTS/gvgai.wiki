@@ -55,12 +55,9 @@ Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will comp
 Run `TestLearningClient.java` in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
 #### 4.b.2) From the Python Client 
-We're working on this...
-
+Run `TestLearningClient.py' in `gvgai/clients/GVGAI-PythonClient/src'. It will compile the client, build the communication and launch the program.
 
 ## Possible issues and actions
-### If gson not found
-Please open *Project structure/Libraries*, add the `gvgai/lib/gson-2.8.0.jar`. 
 ### FileNotFound exception for logd/ClientLog.txt
 Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 ### Got a java.net.BindException: Address already in use (Bind failed)?
