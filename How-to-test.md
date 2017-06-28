@@ -10,8 +10,11 @@
 * You may need to edit `gvgai/src/tracks/SingleLearning/runClient_nocompile.bat` to specify the path to the sdk.
 * If you move the `GVGAI-JavaClient` project to another folder, please change the path to the build and source folders in `runClient_nocompile.bat` or `runClient_nocompile.sh`. Attention: this will affect the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 
-### Step 3: Set your agent
+### Step 3.a): Set your Java agent
 If you want to use your own agent, you can pass the name of agent as a parameter to `JavaClient.java`. Otherwise, the sample random agent `gvgai/clients/GVGAI-JavaClient/src/agents/random/Agent.java` will be used.
+
+### Step 3.b): Set your Python agent
+If you want to use your own agent, you can pass the name of agent as a parameter to `TestLearningClient.py` in `gvgai/clients/GVGAI-PythonClient/src` or `TestSingleLearning.java` in `gvgai/src/tracks/singleLearning/utils`, depending where you will run. Otherwise, the sample random agent `gvgai/clients/GVGAI-PythonClient/src/sampleAgents/Agent.py` will be used.
 
 ### Step 4: Executing 
 
@@ -24,7 +27,7 @@ Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will comp
 Run `TestLearningClient.java` in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
 #### 4.b.2) From the Python Client 
-Run `TestLearningClient.py' in `gvgai/clients/GVGAI-PythonClient/src'. It will compile the client, build the communication and launch the program.
+Run `TestLearningClient.py` in `gvgai/clients/GVGAI-PythonClient/src`. It will compile the client, build the communication and launch the program.
 
 ## Possible issues and actions
 ### FileNotFound exception for logd/ClientLog.txt
