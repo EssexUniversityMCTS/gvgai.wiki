@@ -34,3 +34,9 @@ Run `TestLearningClient.py` in `gvgai/clients/GVGAI-PythonClient/src`. It will c
 Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 ### Got a java.net.BindException: Address already in use (Bind failed)?
 Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
+
+You may also be interested in:
+
+[Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
+
+[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
