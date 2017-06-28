@@ -1,4 +1,6 @@
-# Main steps for testing a controller.
+# Main steps for testing a controller
+
+## How to test: step-by-step
 
 ### Step 1: Import the projects
 * Launch the IDE, open the project `gvgai`.
@@ -11,14 +13,21 @@
 ### Step 3: Set your agent
 If you want to use your own agent, you can pass the name of agent as a parameter to `JavaClient.java`. Otherwise, the sample random agent `gvgai/clients/GVGAI-JavaClient/src/agents/random/Agent.java` will be used.
 
-### Step 4: Executing from the Server
-Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will compile the client, build the communication and launch the program.
+### Step 4: Executing 
 
-### Step 4b: Executing from the Client (Work in progress).
+There are two ways of executing this code: from the server or from the client (either Python or Java). Note that whatever you choose, you only run one of them (it will automatically launch a process for the other one).
 
+#### 4.a) From the Server
+Run `TestSingleLearning.java` in `gvgai/src/tracks/SingleLearning`. It will compile the client, build the communication and launch the program. The output of the server will be shown on the console, while the output of the client will be logged in the logs/ folder: output_client_redirect.txt for stdout, output_client_redirect_err.txt for stderr. 
 
-# Possible issues and actions
-### If gson not found
-Please open *Project structure/Libraries*, add the `gvgai/lib/gson-2.8.0.jar`. 
+#### 4.b.1) From the Java Client 
+Run `TestLearningClient.java` in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
+
+#### 4.b.2) From the Python Client 
+Run `TestLearningClient.py' in `gvgai/clients/GVGAI-PythonClient/src'. It will compile the client, build the communication and launch the program.
+
+## Possible issues and actions
 ### FileNotFound exception for logd/ClientLog.txt
 Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
+### Got a java.net.BindException: Address already in use (Bind failed)?
+Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
