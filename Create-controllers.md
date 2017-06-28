@@ -34,6 +34,6 @@ During the step 2 of training, after terminating a game and receiving the result
 
 You may also be interested in:
 
-[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track)
+[Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
 
 [Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
