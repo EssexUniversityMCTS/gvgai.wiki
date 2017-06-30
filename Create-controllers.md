@@ -4,7 +4,7 @@ A sample random agent is given in the framework.
     public Agent(SerializableStateObservation sso, ElapsedCpuTimer elapsedTimer){...}
 The constructor receives two parameters:
 
-* `SerializableStateObservation sso`: The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information). The `SerializableStateObservation` is the serialised `StateObservation` **without forward model**, which is a `String`.
+* `SerializableStateObservation sso`: The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information), but the events are not included. The [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a `String`.
 * `ElapsedCpuTimer elapsedTimer`: The `ElapsedCpuTimer` is a class that allows querying for the remaining CPU time the agent has to return an action. You can query for the number of milliseconds passed since the method was called (`elapsedMillis()`) or the remaining time until the timer runs out (`remainingTimeMillis()`).
 The constructor has **1 second**. If `remainingTimeMillis()` ≤ 0, this agent is **disqualified** in the game being played.
 
