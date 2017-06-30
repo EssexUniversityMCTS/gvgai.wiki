@@ -1,4 +1,4 @@
-# This page lists some Q&A of the Single Player Learning Track.
+This page lists some Q&A of the Single Player Learning Track.
 ***
 
 ### _Will there be a deep learning library available in the machines running the learning track? Such as Tensorflow or DL4J?_
