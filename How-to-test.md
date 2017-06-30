@@ -40,3 +40,5 @@ You may also be interested in:
 [Create an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/Create-controllers)
 
 [Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
+
+[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
