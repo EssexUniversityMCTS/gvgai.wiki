@@ -2,7 +2,7 @@
 
 The Single-Player Learning track is based on the GVGAI framework. Different from the planning tracks, no forward model is given to the agent, thus, no simulation of games is possible. The agent does still have access to the current game state (objects in the current game state), as in the planning tracks.
 
-This track accept submission of agent written in **Java** or **Python**.
+This track accept submission of agent written in **Java** or **Python**. The Python client has been tested with Python2.7 and Python3.5. **On the server, TensorFlow has been installed for Python3.5.**
 
 This page explains the main competition procedure. For more details about **how to create and test an agent**, please refer to the following pages:
 
