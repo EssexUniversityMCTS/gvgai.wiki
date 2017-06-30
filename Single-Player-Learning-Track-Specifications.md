@@ -42,4 +42,4 @@ For more information, please check:
 
 [Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
 
-
+[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
