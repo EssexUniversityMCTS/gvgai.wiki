@@ -37,3 +37,5 @@ You may also be interested in:
 [Single Player Learning Track Specifications](https://github.com/EssexUniversityMCTS/gvgai/wiki/Single-Player-Learning-Track-Specifications)
 
 [Test an agent](https://github.com/EssexUniversityMCTS/gvgai/wiki/How-to-test)
+
+[Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
