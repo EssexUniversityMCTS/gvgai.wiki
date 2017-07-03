@@ -12,7 +12,7 @@ This page explains the main competition procedure. For more details about **how 
 
 [Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
 
-If you have any questions, please read the above pages. If you can not find the answer to your questions, please do not hesitate to send a query to jialin.liu.cn@gmail.com.
+If you have any questions, please read the above pages first. If you can not find the answer to your questions, please do not hesitate to send a query to jialin.liu.cn@gmail.com.
 
 # Main steps
 For a given game, each agent will have **5 minutes** for training on levels 0,1,2 of the game, the levels 3 and 4 will be used for validation. The communication time is not included by Timer.
