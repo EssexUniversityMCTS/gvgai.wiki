@@ -14,7 +14,9 @@ This page explains the main competition procedure. For more details about **how 
 
 If you have any questions, please read the above pages first. If you can not find the answer to your questions, please do not hesitate to send a query to jialin.liu.cn@gmail.com.
 
-# Main steps
+***
+
+# Main procedure of the competition
 For a given game, each agent will have **5 minutes** for training on levels 0,1,2 of the game, the levels 3 and 4 will be used for validation. The communication time is not included by Timer.
 ## Main steps during training
 1. **Training phase 1:** Playing once levels 0, 1 and 2 in a sequence: Firstly, the agent plays once levels 0,1,2 sequentially. At the end of each level, whether the game has terminated normally or the agent forces to terminate the game, the server will send the results of the (possibly unfinished) game to the agent.
@@ -27,6 +29,8 @@ During the validation, the agent plays once levels 3 and 4 sequentially.
 
 *Remark: Playing each level once or several times is to be decided.*
 
+***
+
 # Structure of framework
 The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gvgai) (master). 
 * `gvgai/src/tracks/`: This package contains `LearningMachine.java`, necessary to run all games.
@@ -37,6 +41,11 @@ The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gv
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-JavaClient/src/agents`.
 * `gvgai/clients/GVGAI-PythonClient`: It contains the all the necessary classes for client, including the communication via sockets and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Python class that inherits from `utils/AbstractPlayer.py`. This class must be named `Agent.py` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-PythonClient/src`.
+
+# Format of the output required from client
+Please take a look at the very simple sample [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) or [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleAgents/Agent.py).
+
+***
 
 For more information, please check:
 
