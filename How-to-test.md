@@ -1,7 +1,7 @@
 # Main steps for testing a controller: step-by-step using IntelliJ.
 
-### Step 1: Import the projects
-* Launch the IDE, open the project [gvgai](https://github.com/EssexUniversityMCTS/gvgai).
+### Step 1: Import the project
+* Launch the IDE, import the project [GVGAI-JavaClient](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-JavaClient) or [GVGAI-PythonClient](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient).
 
 ### Step 2.a): Set your Java agent
 If you want to use your own agent, you can pass the name of agent as a parameter to [JavaClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/JavaClient.java). Otherwise, the sample random agent [agents/random/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) will be used.
