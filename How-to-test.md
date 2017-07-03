@@ -1,6 +1,6 @@
 # Main steps for testing a controller
 
-## How to test: step-by-step
+## How to test: step-by-step using IntelliJ.
 
 ### Step 1: Import the projects
 * Launch the IDE, open the project `gvgai`.
