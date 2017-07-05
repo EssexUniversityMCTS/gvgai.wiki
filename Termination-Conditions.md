@@ -1,6 +1,6 @@
 This page shows the current supported termination conditions by the VGDL engine. The VGDL engine terminates the running game when any of the conditions is satisfied. The game is terminated with either a Win or Lose state. All terminations may specify whether (in 2+ player games), the win state at the end of the game should be determined by the score (using the count_score=True parameter). 
 
-Termination conditions are written in TerminationSet in the game description file. The list of conditions must be in the following format:  
+Termination conditions are written in TerminationSet in the game description file. The list of conditions is checked sequentially (if multiple conditions are true, the first one will trigger) and it must be in the following format:  
 
     TerminationSet
         Condition parameters win=True
