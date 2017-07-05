@@ -3,11 +3,11 @@
 * Please do **NOT** move the client folder out of the `gvgai`, otherwise you will need to edit the sh/bat files which will make the work more complicate. Moving the client source code to another directory is possible but not recommended, as the path to the server source code, to the games, to the sprites will need to be changed.
 * **NO** additional work will be required if you follow the guidelines.
 * **NO** need to run the server manually. If you launch the Java or Python client following the guidelines, the server will be compiled and run automatically.
-* Windows, osx and unix are supported. The corresponding sh/bat will be run automatically.
+* Windows, osx and unix are supported. The corresponding sh/bat will be run automatically. But **if you are really using Windows**, sorry for you...we've observed some isolated problems for Windows users. All have been presented in this page or the [Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track) page.
 ***
 
 # Main steps for testing a controller
-## Step-by-step without IDE
+## Step-by-step without IDE (recommended)
 ### Run a Python agent
 **If you want to run the given sample random Python agent**, all you need to do is to
 1. Go to the folder where the oneclickRunFromPythonClient.sh and oneclickRunFromPythonClient.bat locate (should be `gvgai/blob/master/clients/GVGAI-PythonClient/src`).
