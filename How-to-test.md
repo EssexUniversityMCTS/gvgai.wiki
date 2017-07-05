@@ -1,5 +1,12 @@
 # Main steps for testing a controller
 
+## Important!!! Before starting 
+* Please read **carefully** the following guidelines, otherwise it may not work.
+* Please do **NOT** move the client folder out of the `gvgai`, otherwise you will need to edit the sh/bat files which will make the work more complicate. Moving the client source code to another directory is possible but not recommended, as the path to the server source code, to the games, to the sprites will need to be changed.
+* **NO** additional work will be required if you follow the guidelines.
+* **NO** need to run the server manually. If you launch the Java or Python client following the guidelines, the server will be compiled and run automatically.
+* Windows, osx and unix are supported. The corresponding sh/bat will be run automatically.
+
 ## Step-by-step without IDE
 ### Run a Python agent
 If you want to run the given sample random Python agent, all you need to do is to run the [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh). 
@@ -18,7 +25,7 @@ If you want to run your own agent:
 `java -classpath ${build_folder} TestLearningClient -agentName agents.random.Agent`.
 
 ### Choose a game to play
-If you have downloaded the framework, then you can specific the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
+If you have downloaded the framework, then you can specify the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
 All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0.
 
 ***
@@ -28,10 +35,10 @@ All games for testing can be found in [TestSingleLearning.java](https://github.c
 ### Step 1: Import the project
 * Launch the IDE, import the project [**GVGAI-JavaClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-JavaClient) or [**GVGAI-PythonClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient). Attention: Please import the client not the `gvgai`.
 
-### Step 2.a): Set your Java agent
+### Step 2.a): Set your own Java agent
 If you want to use your own agent, you can pass the name of agent as a parameter to [JavaClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/JavaClient.java). Otherwise, the sample random agent [agents/random/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) will be used.
 
-### Step 2.b): Set your Python agent
+### Step 2.b): Set your own Python agent
 If you want to use your own agent, you can pass the name of agent as a parameter to [TestLearningClient.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/TestLearningClient.py) in `gvgai/clients/GVGAI-PythonClient/src` or [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java) in `gvgai/src/tracks/singleLearning/utils`, depending where you will run. Otherwise, the sample random agent [sampleAgents/Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleAgents/Agent.py) will be used.
 
 ### Step 3: Executing 
@@ -53,8 +60,10 @@ If you are using Eclipse, the build folder is not `out` but `bin`, you need to e
 Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 ### Got a java.net.BindException: Address already in use (Bind failed)?
 Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
-### Set the port for communication
-If you don't want to use the default setting with port 8888, please edit `TestSingleLearning.java`.
+### If the connection hangs
+Please check if the default port 8080 is already being used. If yes, please try another one by editing both 
+`SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/competition/CompetitionParameters.java) and `SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/CompetitionParameters.java) or in [CompetitionParameters.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/CompetitionParameters.py).
+
 ### Path to SDK
 You may need to edit `gvgai/src/tracks/SingleLearning/runClient_nocompile.bat` to specify the path to the sdk.
 ### Path to client code
