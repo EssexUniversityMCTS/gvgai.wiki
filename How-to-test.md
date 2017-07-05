@@ -63,16 +63,19 @@ All games for testing can be found in [TestSingleLearning.java](https://github.c
 ***
 
 ## Possible issues and actions
-### FileNotFound exception for logd/ClientLog.txt
-Please check the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
+### FileNotFound exception for logs/ClientLog.txt
+Please create manually a folder namely `logs`. Normally, the `logs` folder has been created and added to Git. 
+
 ### Got a java.net.BindException: Address already in use (Bind failed)?
 Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
+
 ### If the connection hangs
 Please check if the default port 8080 is already being used. If yes, please try another one by editing both 
 `SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/competition/CompetitionParameters.java) and `SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/CompetitionParameters.java) or in [CompetitionParameters.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/CompetitionParameters.py).
 
 ### Path to SDK
 You may need to edit `gvgai/src/tracks/SingleLearning/runClient_nocompile.bat` to specify the path to the sdk.
+
 ### Path to client code
 If you move the `GVGAI-JavaClient` project to another folder, please change the path to the build and source folders in `runClient_nocompile.bat` or `runClient_nocompile.sh`. Attention: this will affect the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 
