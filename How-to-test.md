@@ -39,22 +39,18 @@
 1. Import the project: Launch the IDE, import the project [**GVGAI-JavaClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-JavaClient).
 **Attention: Please import the client not the `gvgai`.**
 
-**Attention: Please import the client not the `gvgai`.**
-
-**Attention: Please import the client not the `gvgai`.**
-
 2. Set your own Java agent
 If you want to use your own agent, you can pass the name of agent as a parameter to [JavaClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/JavaClient.java). Otherwise, the sample random agent [agents/random/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) will be used.
 
 3. Run [TestLearningClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/TestLearningClient.java) in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
+**If you are using Windows**:
+* If you fail with this, please check if the path to `javac` is set, please refer to [javac-isnt-working-in-windows-command-prompt](https://stackoverflow.com/questions/17665342/javac-isnt-working-in-windows-command-prompt).
+
+* If after checking the above one, it still hangs, please try to run it using `oneclickRunFromPythonClient.sh` or `oneclickRunFromPythonClient.bat`. It has been observed that in Windows 7 (64bits), the `oneclickRunFromPythonClient.bat` works but under Eclipse it does not work properly.
+
 ### Run a Python agent
 1. Import the project: Launch the IDE, import the project [**GVGAI-PythonClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient). 
-
-**Attention: Please import the client not the `gvgai`.**
-
-**Attention: Please import the client not the `gvgai`.**
-
 **Attention: Please import the client not the `gvgai`.**
 
 2. Set your own Python agent
