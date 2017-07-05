@@ -64,7 +64,7 @@ If you have downloaded the framework, then you can specify the game for testing.
 All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0.
 ***
 
-## Possible issues and actions 
+# Possible issues and actions 
 
 ### Got a java.net.BindException: Address already in use (Bind failed)?
 Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
