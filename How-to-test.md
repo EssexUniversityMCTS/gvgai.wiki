@@ -9,21 +9,28 @@
 # Main steps for testing a controller
 ## Step-by-step without IDE
 ### Run a Python agent
-If you want to run the given sample random Python agent, all you need to do is to run the [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh). 
-If you want to run your own agent:
-1. Make sure that your agent is named as `Agent.py` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. For instance, the sample agent is defined in `GVGAI-PythonClient/src/sampleAgents/Agent.py`.
-2. In [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh), in the Python run command line, add the option `-agentName ${yourAgentPackage}.Agent`. E.g., 
+**If you want to run the given sample random Python agent**, all you need to do is to
+1. Go to the folder where the oneclickRunFromPythonClient.sh and oneclickRunFromPythonClient.bat locate (should be `gvgai/blob/master/clients/GVGAI-PythonClient/src`).
+2. Run [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) or [oneclickRunFromPythonClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.bat).
 
+**If you want to run your own Python agent**:
+1. Make sure that your agent is named as `Agent.py` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. For instance, the sample agent is defined in `GVGAI-PythonClient/src/sampleAgents/Agent.py`.
+2. Go to the folder where the oneclickRunFromPythonClient.sh and oneclickRunFromPythonClient.bat locate (should be `gvgai/clients/GVGAI-PythonClient/src`).
+3. In [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromJavaClient.bat), in the Python run command line, add the option `-agentName ${yourAgentPackage}`. E.g.,
 `python TestLearningClient.py -agentName sampleAgents.Agent`.
+4. Run oneclickRunFromPythonClient.sh or oneclickRunFromPythonClient.bat.
 
 ### Run a Java agent
-If you want to run the given sample random Python agent, all you need to do is to run the [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh).
-If you want to run your own agent:
+**If you want to run the given sample random Java agent**, all you need to do is to 
+1. Go to the folder where the oneclickRunFromJavaClient.sh and oneclickRunFromJavaClient.bat locate (should be `gvgai/clients/GVGAI-JavaClient/src`).
+2. Run [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromJavaClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.bat).
+
+**If you want to run your own Java agent**:
 1. Make sure that your agent is named as `Agent.java` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. 
-2. In [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh), in the Java run command line, add the option `-agentName ${yourAgentPackage}`. E.g.,
-
+2. Go to the folder where the oneclickRunFromJavaClient.sh and oneclickRunFromJavaClient.bat locate (should be `gvgai/blob/master/clients/GVGAI-JavaClient/src`).
+3. In [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromJavaClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.bat), in the Java run command line, add the option `-agentName ${yourAgentPackage}`. E.g.,
 `java -classpath ${build_folder} TestLearningClient -agentName agents.random.Agent`.
-
+4. Run oneclickRunFromJavaClient.sh or oneclickRunFromJavaClient.bat.
 ***
 
 ## Step-by-step using IntelliJ
