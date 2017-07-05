@@ -1,12 +1,12 @@
-# Main steps for testing a controller
-
-## Important!!! Before starting 
+# Important!!! Before starting 
 * Please read **carefully** the following guidelines, otherwise it may not work.
 * Please do **NOT** move the client folder out of the `gvgai`, otherwise you will need to edit the sh/bat files which will make the work more complicate. Moving the client source code to another directory is possible but not recommended, as the path to the server source code, to the games, to the sprites will need to be changed.
 * **NO** additional work will be required if you follow the guidelines.
 * **NO** need to run the server manually. If you launch the Java or Python client following the guidelines, the server will be compiled and run automatically.
 * Windows, osx and unix are supported. The corresponding sh/bat will be run automatically.
+***
 
+# Main steps for testing a controller
 ## Step-by-step without IDE
 ### Run a Python agent
 If you want to run the given sample random Python agent, all you need to do is to run the [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh). 
@@ -24,16 +24,18 @@ If you want to run your own agent:
 
 `java -classpath ${build_folder} TestLearningClient -agentName agents.random.Agent`.
 
-### Choose a game to play
-If you have downloaded the framework, then you can specify the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
-All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0.
-
 ***
 
 ## Step-by-step using IntelliJ
 
 ### Step 1: Import the project
-* Launch the IDE, import the project [**GVGAI-JavaClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-JavaClient) or [**GVGAI-PythonClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient). Attention: Please import the client not the `gvgai`.
+* Launch the IDE, import the project [**GVGAI-JavaClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-JavaClient) or [**GVGAI-PythonClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient). 
+
+**Attention: Please import the client not the `gvgai`.**
+
+**Attention: Please import the client not the `gvgai`.**
+
+**Attention: Please import the client not the `gvgai`.**
 
 ### Step 2.a): Set your own Java agent
 If you want to use your own agent, you can pass the name of agent as a parameter to [JavaClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/JavaClient.java). Otherwise, the sample random agent [agents/random/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) will be used.
@@ -52,7 +54,12 @@ Run [TestLearningClient.py](https://github.com/EssexUniversityMCTS/gvgai/blob/ma
 ***
 ## For Eclipse users
 If you are using Eclipse, the build folder is not `out` but `bin`, you need to edit the [runServer_nocompile.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/runServer_nocompile.sh) at `gvgai/clients/GVGAI-JavaClient/src/utils` or [runServer_nocompile_python.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/runServer_nocompile_python.sh) at `gvgai/clients/GVGAI-PythonClient/src/utils`.
+***
 
+# Advanced settings
+## Choose a game to play
+If you have downloaded the framework, then you can specify the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
+All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0.
 ***
 
 ## Possible issues and actions
