@@ -3,7 +3,7 @@
 * Please do **NOT** move the client folder out of the `gvgai`, otherwise you will need to edit the sh/bat files which will make the work more complicate. Moving the client source code to another directory is possible but not recommended, as the path to the server source code, to the games, to the sprites will need to be changed.
 * **NO** additional work will be required if you follow the guidelines.
 * **NO** need to run the server manually. If you launch the Java or Python client following the guidelines, the server will be compiled and run automatically.
-* Windows, osx and unix are supported. The corresponding sh/bat will be run automatically. But **if you are really using Windows**, wish you good luck...we've observed some isolated problems for some Windows users (some Windows users have not met any problem at all). All observed cases have been presented in this page or the [Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track) page.
+* Windows, osx and unix are supported. The corresponding sh/bat will be run automatically. But **if you are really using Windows**, wish you good luck...we've observed some isolated problems for some Windows users (some Windows users have not met any problem at all). All observed cases have been presented at the bottom of this page.
 ***
 
 # Main steps for testing a controller
@@ -44,11 +44,6 @@ If you want to use your own agent, you can change the name of agent in [TestLear
 
 3. Run [TestLearningClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/TestLearningClient.java) in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
-**If you are using Windows**:
-* If you fail with this, please check if the path to `javac` is set, please refer to [javac-isnt-working-in-windows-command-prompt](https://stackoverflow.com/questions/17665342/javac-isnt-working-in-windows-command-prompt).
-
-* If after checking the above one, it still hangs, please try to run it using `oneclickRunFromPythonClient.sh` or `oneclickRunFromPythonClient.bat`. It has been observed that in Windows 7 (64bits), the `oneclickRunFromPythonClient.bat` works but under Eclipse it does not work properly.
-
 ### Run a Python agent
 1. Import the project: Launch the IDE, import the project [**GVGAI-PythonClient**](https://github.com/EssexUniversityMCTS/gvgai/tree/master/clients/GVGAI-PythonClient). 
 **Attention: Please import the client not the `gvgai`.**
@@ -69,9 +64,7 @@ If you have downloaded the framework, then you can specify the game for testing.
 All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0.
 ***
 
-## Possible issues and actions
-### FileNotFound exception for logs/ClientLog.txt
-Please create manually a folder namely `logs`. Normally, the `logs` folder has been created and added to Git. 
+## Possible issues and actions 
 
 ### Got a java.net.BindException: Address already in use (Bind failed)?
 Maybe another process is already running at that port. In Unix, check: lsof -i tcp:\<port\>
@@ -80,13 +73,23 @@ Maybe another process is already running at that port. In Unix, check: lsof -i t
 Please check if the default port 8080 is already being used. If yes, please try another one by editing both 
 `SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/competition/CompetitionParameters.java) and `SOCKET_PORT` in [CompetitionParameters.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/CompetitionParameters.java) or in [CompetitionParameters.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/CompetitionParameters.py).
 
-### Path to SDK
-You may need to edit `gvgai/src/tracks/SingleLearning/runClient_nocompile.bat` to specify the path to the sdk.
-
 ### Path to client code
 If you move the `GVGAI-JavaClient` project to another folder, please change the path to the build and source folders in `runClient_nocompile.bat` or `runClient_nocompile.sh`. Attention: this will affect the location of the output file ClientLog.txt (see `GVGAI-JavaClient/src/utils/IO.java`).
 
+***
+# Special notes for Windows users
+**If you failed in the first run, please don't lose your confidence.**
 
+### FileNotFound exception for logs/ClientLog.txt
+Please create manually a folder namely `logs`. Normally, the `logs` folder has been created and added to Git.
+
+### Path to SDK
+You may need to edit `gvgai/src/tracks/SingleLearning/runClient_nocompile.bat` to specify the path to the sdk.
+
+### If you run a Java client and it hangs
+* If you fail with this, please check if the path to `javac` is set, please refer to [javac-isnt-working-in-windows-command-prompt](https://stackoverflow.com/questions/17665342/javac-isnt-working-in-windows-command-prompt).
+
+* If after checking the above one, it still hangs, please try to run it using `oneclickRunFromPythonClient.sh` or `oneclickRunFromPythonClient.bat`. It has been observed that in Windows 7 (64bits), the `oneclickRunFromPythonClient.bat` works but under Eclipse it does not work properly.
 
 ***
 
