@@ -70,7 +70,7 @@ This termination condition states: the player will lose the level, if the number
 This termination condition states: the player will lose the level, if the number of `brokenegg` and `egg` is equal to 1 (either one of them on the level).  
 
     Timeout limit=1500 win=True
-This termination condition states: the player will win the level, if he can survive for 1500 time ticks.
+This termination condition states: the player will win the level, if he can survive for 1500 time ticks after the start of the game.
 
     Timeout limit=1500 count_score=True
-This termination condition states: the player with most points will win the level, if they can survive for 1500 time ticks.
+This termination condition states: the player with most points will win the level, if they can survive for 1500 time ticks after the start of the game.
