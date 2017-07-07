@@ -70,10 +70,20 @@ You can pass arguments to your client. The legal ones are listed below:
 ## If you are using IDE to run your Java/Python client directly from `TestLearningClient.java` or `TestLearningClient.py`, the above arguments can be passed to the Java or Python main class, otherwise the default values will be used.
 
 ## If you are using oneclick*sh/bat files to run your Java/Python client, the `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
+
 The options can be passed in the sh/bat files as below.
-### Python client:
+### Python client
+In oneclickFromPythonClient.bat or oneclickFromPythonClient.sh
 `python TestLearningClient.py -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
-**Attention**: The `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
+
+### Java client
+In oneclickFromJavaClient.sh:
+
+`java -classpath ${build_folder} TestLearningClient -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
+
+In oneclickFromJavaClient.bat:
+`java -cp %build_folder% TestLearningClient -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
+
 
 ## Choose a game to play
 If you have downloaded the framework, then you can specify the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
