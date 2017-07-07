@@ -1,3 +1,12 @@
+This page explain 
+* Quick set up with/without an IDE.
+* How to run a sample Python or Java client with / without an IDE.
+* How to run your Python or Java client with / without an IDE.
+* Legal arguments / Advanced setting.
+* Special guidelines for some Windows users.
+
+More Q&A can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track).
+
 # Important!!! Before starting 
 * Please read **carefully** the following guidelines, otherwise it may not work.
 * Please do **NOT** move the client folder out of the `gvgai`, otherwise you will need to edit the sh/bat files which will make the work more complicate. Moving the client source code to another directory is possible but not recommended, as the path to the server source code, to the games, to the sprites will need to be changed.
