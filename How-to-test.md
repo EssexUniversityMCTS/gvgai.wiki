@@ -85,11 +85,13 @@ The `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be p
 The options can be passed in the sh/bat files as below.
 
 **Python client**: 
+
 In oneclickFromPythonClient.bat or oneclickFromPythonClient.sh
 
 `python TestLearningClient.py -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
 
 **Java client**:
+
 In oneclickFromJavaClient.sh:
 
 `java -classpath ${build_folder} TestLearningClient -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
