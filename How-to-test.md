@@ -67,9 +67,11 @@ You can pass arguments to your client. The legal ones are listed below:
 * **-agentName [NameOfAgentToRun]**: The name of your agent, should be the same to the package name and your GVGAI account username. Default: `sampleAgents.Agent` for Python and `agents.random.Agent` for Java.
 * **[-visuals]**: Visualisation of game playing on if this is passed. Otherwise, visualisation off.
 
-## If you are using IDE to run your Java/Python client directly from `TestLearningClient.java` or `TestLearningClient.py`, the above arguments can be passed to the Java or Python main class, otherwise the default values will be used.
+## If you are running your Java/Python client with an IDE
+The above arguments can be passed to the Java or Python main class, otherwise the default values will be used.
 
-## If you are using oneclick*sh/bat files to run your Java/Python client, the `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
+## If you are running your Java/Python client without an IDE
+The `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
 
 The options can be passed in the sh/bat files as below.
 ### Python client
