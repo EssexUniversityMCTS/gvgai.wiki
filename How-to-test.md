@@ -1,4 +1,4 @@
-This page explain 
+This page explains 
 * Quick set up with/without an IDE.
 * How to run a sample Python or Java client with / without an IDE.
 * How to run your Python or Java client with / without an IDE.
