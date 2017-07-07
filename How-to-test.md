@@ -59,6 +59,22 @@ If you are using Eclipse, the build folder is not `out` but `bin`, you need to e
 ***
 
 # Advanced settings
+## Legal arguments
+You can pass arguments to your client. The legal ones are listed below:
+* **-serverDir [PathToServerCode]**: Where the source folder of the server code locates. Default: `..\\..\\..` for Windows system or `../../..` for osx and unix.
+* **-shDir [PathToTheScriptToBuildServer]**: Where the script to build and run the server locates. Default: `utils`.
+* **-gameId [IdOfGameToPlay]**: The id of the game to play. Default: `0`.
+* **-agentName [NameOfAgentToRun]**: The name of your agent, should be the same to the package name and your GVGAI account username. Default: `sampleAgents.Agent` for Python and `agents.random.Agent` for Java.
+* **[-visuals]**: Visualisation of game playing on if this is passed. Otherwise, visualisation off.
+
+## If you are using IDE to run your Java/Python client directly from `TestLearningClient.java` or `TestLearningClient.py`, the above arguments can be passed to the Java or Python main class, otherwise the default values will be used.
+
+## If you are using oneclick*sh/bat files to run your Java/Python client, the `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
+The options can be passed in the sh/bat files as below.
+### Python client:
+`python TestLearningClient.py -serverDir [PathToServerCode] -shDir [PathToTheScriptToBuildServer] -gameId [IdOfGameToPlay] -agentName [NameOfAgentToRun] [-visuals]`
+**Attention**: The `-serverDir [PathToServerCode]` is NO MORE optional!!! It should always be passed to specify the path to the server code. This is due to the different working paths when running the main class using IDE or running the oneclick*sh/bat files. If you did not move the client code out of the `gvgai` folder, then the current setting in the scripts should work.
+
 ## Choose a game to play
 If you have downloaded the framework, then you can specify the game for testing. Note that in the competition, your agent will play on a set of unknown games and you won't be able to choose the game to play.
 All games for testing can be found in [TestSingleLearning.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/tracks/singleLearning/TestSingleLearning.java). You can passing the game to [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) using `-gameId 0` for the game with index 0. Same for bat files.
