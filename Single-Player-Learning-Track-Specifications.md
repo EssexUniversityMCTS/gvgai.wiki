@@ -2,7 +2,7 @@
 
 The Single-Player Learning track is based on the GVGAI framework. Different from the planning tracks, no forward model is given to the agent, thus, no simulation of games is possible. The agent does still have access to the current game state (objects in the current game state), as in the planning tracks.
 
-This track accept submission of agent written in **Java** or **Python**. The Python client has been tested with Python2.7 and Python3.5. On the server, **TensorFlow** has been installed for Python3.5.
+
 
 This page explains the main competition procedure. For more details about **how to create and test an agent**, please refer to the following pages:
 
@@ -13,6 +13,12 @@ This page explains the main competition procedure. For more details about **how 
 [Q&A](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q&A-of-Single-Player-Learning-Track)
 
 If you have any questions, please read the above pages first. If you can not find the answer to your questions, please do not hesitate to send a query to jialin.liu.cn@gmail.com.
+***
+
+# Support
+* You can run the Single-Player Learning framework on Unix, Mac OS X or Windows.
+* This track accepts submission of agent written in **Java** or **Python**. The Python client has been tested with Python3.5. On the server, **TensorFlow** has been installed for Python3.5.
+* The agent can choose to receive a serialised JSON game state (String) or an image (PNG).
 
 ***
 
@@ -43,7 +49,7 @@ During the testing phase, the package can be located in `gvgai/clients/GVGAI-Jav
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-PythonClient/src`.
 
 # Format of the output required from client
-Please take a look at the very simple sample [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) or [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleAgents/Agent.py).
+Please take a look at the very simple sample [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) or [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
 
 ***
 
