@@ -1,10 +1,43 @@
-This page details the methods to be implemented in the controller.
-A sample random agent is given in the framework.
+The Single-Player Learning track accepts submission of agent written in Java or Python. The Python client has been tested with Python3.5. On the server, TensorFlow has been installed for Python3.5.
+
+This page details the methods to be implemented in the Java agent or Python agent.
+
+***
+
+# For both Java and Python users
+Both Java and Python agents can choose the format of serialised state observation to receive: a serialised JSON game observation (String) or an image (PNG).
+## SerializableStateObservation
+The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information), but the events are not included. The [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a **String** or **image (.png)**.
+## The legal serialised state observation types
+There are three legal serialised state observation types:
+* `Types.LEARNING_SSO_TYPE.JSON`: serialised `StateObservation` without screenshot.
+* `Types.LEARNING_SSO_TYPE.IMAGE`: screenshot of the game and `gameScore`, `gameTick`, `gameWinner`, `isGameOver` and `availableActions`.
+* `Types.LEARNING_SSO_TYPE.BOTH`: All above.
+## How to set the serialised state observation type
+* Java agent: Your agent can set the serialised state observation type by doing `lastSsoType = Types.LEARNING_SSO_TYPE.JSON;` for instance.
+* Python agent: Your agent can set the serialised state observation type by doing `self.lastSsoType = LEARNING_SSO_TYPE.JSON` for instance.
+## When to set the serialised state observation type
+By default, `Types.LEARNING_SSO_TYPE.JSON` is set for Java agent and `LEARNING_SSO_TYPE.JSON` for Python agent.
+You can re-set the serialised state observation type when a game is stated, initialised, being played or finished (terminate normally or abort).
+* When a game is started: set the serialised state observation type in the constructor of the Agent class, thus `Agent(...)`.
+* When a game is initialised: set the serialised state observation type in `init(...)`.
+* When a game is being played: set the serialised state observation type in `act(..)`.
+* When a game is finished: set the serialised state observation type in `results(...)`.
+
+## If choosing JSON
+
+# For Java users
+## Java sample agent
+[Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) 
+
+### 
+### 
+## Agent class
 ### Constructor of the agent class
     public Agent(SerializableStateObservation sso, ElapsedCpuTimer elapsedTimer){...}
 The constructor receives two parameters:
 
-* `SerializableStateObservation sso`: The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information), but the events are not included. The [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a `String`.
+* `SerializableStateObservation sso`: The `StateObservation` is the observation of the current state of the game, which can be used in deciding the next action to take by the agent (see [doc for planning track](https://github.com/EssexUniversityMCTS/gvgai/wiki/Creating-Controllers) for detailed information), but the events are not included. The [SerializableStateObservation](https://github.com/EssexUniversityMCTS/gvgai/blob/master/src/core/game/SerializableStateObservation.java) is the serialised `StateObservation` **without forward model**, which is a **String** or **image (.png)**.
 * `ElapsedCpuTimer elapsedTimer`: The `ElapsedCpuTimer` is a class that allows querying for the remaining CPU time the agent has to return an action. You can query for the number of milliseconds passed since the method was called (`elapsedMillis()`) or the remaining time until the timer runs out (`remainingTimeMillis()`).
 The constructor has **1 second**. If `remainingTimeMillis()` ≤ 0, this agent is **disqualified** in the game being played.
 
@@ -31,6 +64,12 @@ During the step 2 of training, after terminating a game and receiving the result
 
 * `SerializableStateObservation sso`: the serialised observation of final game stat at termination.
 * `ElapsedCpuTimer elapsedTimer`: The global timer with maximal time 5 mins for the whole training. If there is no time left (`remainingTimeMillis()` ≤ 0), an extract timer with maximal time=1 second will be passed.
+***
+
+# For Python users
+## Python sample agent
+[Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
+***
 
 You may also be interested in:
 
