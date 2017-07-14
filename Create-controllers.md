@@ -40,7 +40,9 @@ You can re-set the serialised state observation type when a game is stated, init
 ***
 
 # For Java users: Agent class
-A sample random agent: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) 
+A sample random agent: [Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java).
+
+The Agent class should inherit from [utils/AbstractPlayer.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/utils/AbstractPlayer.java).
 ## Constructor of the agent class
     public Agent(SerializableStateObservation sso, ElapsedCpuTimer elapsedTimer){...}
 The constructor receives two parameters:
@@ -75,8 +77,11 @@ During the step 2 of training, after terminating a game and receiving the result
 ***
 
 # For Python users
-## Python sample agent
-[Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
+A sample random agent: [Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py).
+
+The Agent class should inherit from [utils/AbstractPlayer.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/utils/AbstractPlayer.py).
+
+The interface of the Python agent remains the same as the Java agent.
 ***
 
 You may also be interested in:
