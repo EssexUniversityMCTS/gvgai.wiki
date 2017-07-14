@@ -43,7 +43,7 @@ The framework can be downloaded [here](https://github.com/EssexUniversityMCTS/gv
 
 ## Structure of the client
 * `gvgai/clients/GVGAI-JavaClient`: It contains the all the necessary classes for client, including the communication via sockets and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Java class that inherits from `utils/AbstractPlayer.java`. This class must be named `Agent.java` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
-During the testing phase, the package can be located in `gvgai/clients/GVGAI-JavaClient/src/agents`.
+During the testing phase, the package can be located in `gvgai/clients/GVGAI-JavaClient/src`.
 * `gvgai/clients/GVGAI-PythonClient`: It contains the all the necessary classes for client, including the communication via sockets and a sample random agent. You can create an agent for the Single-Player Learning Track of the GVG-AI competition just by creating a Python class that inherits from `utils/AbstractPlayer.py`. This class must be named `Agent.py` and its package must be the same as the username you used to register to the website (this is in order to allow the server to run your controller when you submit). 
 During the testing phase, the package can be located in `gvgai/clients/GVGAI-PythonClient/src`.
 
