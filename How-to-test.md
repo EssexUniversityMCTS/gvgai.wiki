@@ -23,10 +23,10 @@ More Q&A can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q
 2. Run [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.sh) or [oneclickRunFromPythonClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromPythonClient.bat).
 
 **If you want to run your own Python agent**:
-1. Make sure that your agent is named as `Agent.py` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. For instance, the sample agent is defined in `GVGAI-PythonClient/src/sampleAgents/Agent.py`.
+1. Make sure that your agent is named as `Agent.py` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. For instance, the sample agent is defined in `GVGAI-PythonClient/src/sampleRandom/Agent.py`.
 2. Go to the folder where the oneclickRunFromPythonClient.sh and oneclickRunFromPythonClient.bat locate (should be `gvgai/clients/GVGAI-PythonClient/src`).
 3. In [oneclickRunFromPythonClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromPythonClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/oneclickRunFromJavaClient.bat), in the Python run command line, add the option `-agentName ${yourAgentPackage}`. E.g.,
-`python TestLearningClient.py -agentName sampleAgents.Agent`.
+`python TestLearningClient.py -agentName sampleRandom.Agent`.
 4. Run oneclickRunFromPythonClient.sh or oneclickRunFromPythonClient.bat.
 
 ### Run a Java agent
@@ -38,7 +38,7 @@ More Q&A can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q
 1. Make sure that your agent is named as `Agent.java` and located in a package with same name as your account on [GVGAI](http://www.gvgai.net/) and located in the source folder. 
 2. Go to the folder where the oneclickRunFromJavaClient.sh and oneclickRunFromJavaClient.bat locate (should be `gvgai/blob/master/clients/GVGAI-JavaClient/src`).
 3. In [oneclickRunFromJavaClient.sh](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.sh) or [oneclickRunFromJavaClient.bat](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/oneclickRunFromJavaClient.bat), in the Java run command line, add the option `-agentName ${yourAgentPackage}`. E.g.,
-`java -classpath ${build_folder} TestLearningClient -agentName agents.random.Agent`.
+`java -classpath ${build_folder} TestLearningClient -agentName sampleRandom.Agent`.
 4. Run oneclickRunFromJavaClient.sh or oneclickRunFromJavaClient.bat.
 ***
 
@@ -49,7 +49,7 @@ More Q&A can be found [here](https://github.com/EssexUniversityMCTS/gvgai/wiki/Q
 **Attention: Please import the client not the `gvgai`.**
 
 2. Set your own Java agent
-If you want to use your own agent, you can change the name of agent in [TestLearningClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/TestLearningClient.java). Otherwise, the sample random agent [agents/random/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/agents/random/Agent.java) will be used.
+If you want to use your own agent, you can change the name of agent in [TestLearningClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/TestLearningClient.java). Otherwise, the sample random agent [sampleRandom/Agent.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/sampleRandom/Agent.java) will be used.
 
 3. Run [TestLearningClient.java](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-JavaClient/src/TestLearningClient.java) in `gvgai/GVGAI-JavaClient/src/`. It will compile the server, build the communication and launch the program. The output of the client will be shown on the console, while the output of the server will be logged in the logs/ folder: output_server_redirect.txt for stdout, output_server_redirect_err.txt for stderr. 
 
@@ -58,7 +58,7 @@ If you want to use your own agent, you can change the name of agent in [TestLear
 **Attention: Please import the client not the `gvgai`.**
 
 2. Set your own Python agent
-If you want to use your own agent, you can pass the name of agent as a parameter to [TestLearningClient.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/TestLearningClient.py) in `gvgai/clients/GVGAI-PythonClient/src`. Otherwise, the sample random agent [sampleAgents/Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleAgents/Agent.py) will be used.
+If you want to use your own agent, you can pass the name of agent as a parameter to [TestLearningClient.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/TestLearningClient.py) in `gvgai/clients/GVGAI-PythonClient/src`. Otherwise, the sample random agent [sampleRandom/Agent.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/sampleRandom/Agent.py) will be used.
 
 3. Run [TestLearningClient.py](https://github.com/EssexUniversityMCTS/gvgai/blob/master/clients/GVGAI-PythonClient/src/TestLearningClient.py) in `gvgai/clients/GVGAI-PythonClient/src`. It will compile the client, build the communication and launch the program.
 
