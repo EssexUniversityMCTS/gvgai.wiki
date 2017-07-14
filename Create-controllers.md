@@ -26,7 +26,7 @@ For more details, please refer to [SerializableStateObservation](https://github.
         lastSsoType = Types.LEARNING_SSO_TYPE.JSON; 
 * Python agent: for instance, your agent can set the serialised state observation type by doing
 
-        `self.lastSsoType = LEARNING_SSO_TYPE.JSON
+        self.lastSsoType = LEARNING_SSO_TYPE.JSON
 
 ## When to set the serialised state observation type
 By default, `Types.LEARNING_SSO_TYPE.JSON` is set for Java agent and `LEARNING_SSO_TYPE.JSON` for Python agent.
