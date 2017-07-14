@@ -18,7 +18,7 @@ If you have any questions, please read the above pages first. If you can not fin
 # Support
 * You can run the Single-Player Learning framework on Unix, Mac OS X or Windows.
 * This track accepts submission of agent written in **Java** or **Python**. The Python client has been tested with Python3.5. On the server, **TensorFlow** has been installed for Python3.5.
-* The agent can choose to receive a serialised JSON game state (**String**) or an image (**PNG**).
+* The agent can choose to receive a serialised JSON game observation (**String**) or an image (**PNG**).
 
 ***
 
