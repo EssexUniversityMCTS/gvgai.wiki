@@ -13,6 +13,6 @@ This is a basic genetic algorithm based rule generator. The main idea is to begi
 2. A do-nothing agent which makes no moves will survive the first 40 steps (1.6 seconds) of playtime.
 3. A random agent, a baseline agent, and a smart agent play the game. The number of bad-frames is totaled throughout the playthroughs. **Bad Frames** are defined as frames in which game sprites are drawn outside the boundaries of the screen. If > 30% of the frames are bad, this chromosome is infeasible.
 
-**Mutation**:
+**Mutation**: There are 3 types of mutation, and 2-subtypes for each type. _Insertion_ is subdivided into new parameter insertion and new rule insertion. _Deletion_ is subdivided into parameter deletion and rule deletion. _Modification_ is subdivided into modification of a parameter and modification of a rule. Each chromosome has a 10% chance to mutate.
 
 **Crossover**: All crossovers are done using simple one-point crossover, ie at a random point in one parent's ruleset, a part will be swapped with a part of the other parent's ruleset.
