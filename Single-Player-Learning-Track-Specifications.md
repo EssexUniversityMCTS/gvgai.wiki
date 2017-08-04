@@ -31,9 +31,7 @@ For a given game, each agent will have **5 minutes** for training on levels 0,1,
 In case that 5 minutes has been used up, the results and observation of the game will still be sent to the agent and the agent will have no more than **1 second** before the validation.
 
 ## Main steps during validation
-During the validation, the agent plays once levels 3 and 4 sequentially.
-
-*Remark: Playing each level once or several times is to be decided.*
+During the validation, the agent plays 10 times levels 3 and 4 sequentially.
 
 ***
 
