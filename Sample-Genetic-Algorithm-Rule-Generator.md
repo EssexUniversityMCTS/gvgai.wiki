@@ -4,7 +4,7 @@ This is a basic genetic algorithm based rule generator. The main idea is to begi
 
 **Rank Selection**: The population then undergoes traditional rank selection by fitness.
 
-**Evolutionary Loop**: Beginning here, the process will continue indefinitely until competition parameter timeout. The current population is subdivided into two populations based on their feasibility, which is calculated inside of the Chromosome **Calculate Fitness** function. After sorting populations based off fitness, Rank Selection occurs to populate the new generation. Two chromosomes will be selected to parent two child chromosomes, using crossover and mutation. This process repeats until a fully new generation has been created. Then the best chromosome from the last generation is forwarded into the new one.
+**Evolutionary Loop**: Beginning here, the process will continue indefinitely until competition parameter timeout. The current population is subdivided into two populations based on their feasibility, which is calculated inside of the Chromosome **Calculate Fitness** function. After sorting populations based off fitness, Rank Selection occurs to populate the new generation. Two chromosomes will be selected to parent two child chromosomes, using crossover and mutation. This process repeats until a fully new generation has been created. Then the best chromosome from the last generation is forwarded into the new one. At timeout, the highest ranked chromosome of the last completed generation is returned as the generated ruleset.
 
 **Calculate Fitness**: Each chromosome has its fitness calculated every generation. Three agents play the game, and fitness is calculated from a combination of their score, win-rate, unique interaction rules triggered, and game length. 
 
